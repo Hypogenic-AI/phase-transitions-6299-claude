@@ -1,0 +1,636 @@
+[
+  {
+    "id": "2305.00866",
+    "title": "Attack-SAM: Towards Attacking Segment Anything Model With Adversarial Examples",
+    "authors": [
+      "Chenshuang Zhang",
+      "Chaoning Zhang",
+      "Taegoo Kang"
+    ],
+    "year": 2023,
+    "abstract": "Segment Anything Model (SAM) has attracted significant attention recently, due to its impressive performance on various downstream tasks in a zero-short manner. Computer vision (CV) area might follow the natural language processing (NLP) area to embark on a path from task-specific vision models toward foundation models. However, deep vision models are widely recognized as vulnerable to adversarial",
+    "url": "https://arxiv.org/pdf/2305.00866v2",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2602.03265",
+    "title": "Beyond Suffixes: Token Position in GCG Adversarial Attacks on Large Language Models",
+    "authors": [
+      "Hicham Eddoubi",
+      "Umar Faruk Abdullahi",
+      "Fadi Hassan"
+    ],
+    "year": 2026,
+    "abstract": "Large Language Models (LLMs) have seen widespread adoption across multiple domains, creating an urgent need for robust safety alignment mechanisms. However, robustness remains challenging due to jailbreak attacks that bypass alignment via adversarial prompts. In this work, we focus on the prevalent Greedy Coordinate Gradient (GCG) attack and identify a previously underexplored attack axis in jailb",
+    "url": "https://arxiv.org/pdf/2602.03265v1",
+    "categories": [
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "2509.06350",
+    "title": "Mask-GCG: Are All Tokens in Adversarial Suffixes Necessary for Jailbreak Attacks?",
+    "authors": [
+      "Junjie Mu",
+      "Zonghao Ying",
+      "Zhekui Fan"
+    ],
+    "year": 2025,
+    "abstract": "Jailbreak attacks on Large Language Models (LLMs) have demonstrated various successful methods whereby attackers manipulate models into generating harmful responses that they are designed to avoid. Among these, Greedy Coordinate Gradient (GCG) has emerged as a general and effective approach that optimizes the tokens in a suffix to generate jailbreakable prompts. While several improved variants of ",
+    "url": "https://arxiv.org/pdf/2509.06350v2",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.CR"
+    ]
+  },
+  {
+    "id": "2509.00391",
+    "title": "The Resurgence of GCG Adversarial Attacks on Large Language Models",
+    "authors": [
+      "Yuting Tan",
+      "Xuying Li",
+      "Zhuo Li"
+    ],
+    "year": 2025,
+    "abstract": "Gradient-based adversarial prompting, such as the Greedy Coordinate Gradient (GCG) algorithm, has emerged as a powerful method for jailbreaking large language models (LLMs). In this paper, we present a systematic appraisal of GCG and its annealing-augmented variant, T-GCG, across open-source LLMs of varying scales. Using Qwen2.5-0.5B, LLaMA-3.2-1B, and GPT-OSS-20B, we evaluate attack effectiveness",
+    "url": "https://arxiv.org/pdf/2509.00391v1",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.CR"
+    ]
+  },
+  {
+    "id": "2404.07921",
+    "title": "AmpleGCG: Learning a Universal and Transferable Generative Model of Adversarial Suffixes for Jailbreaking Both Open and Closed LLMs",
+    "authors": [
+      "Zeyi Liao",
+      "Huan Sun"
+    ],
+    "year": 2024,
+    "abstract": "As large language models (LLMs) become increasingly prevalent and integrated into autonomous systems, ensuring their safety is imperative. Despite significant strides toward safety alignment, recent work GCG~\\citep{zou2023universal} proposes a discrete token optimization algorithm and selects the single suffix with the lowest loss to successfully jailbreak aligned LLMs. In this work, we first disc",
+    "url": "https://arxiv.org/pdf/2404.07921v3",
+    "categories": [
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2502.13141",
+    "title": "UniGuardian: A Unified Defense for Detecting Prompt Injection, Backdoor Attacks and Adversarial Attacks in Large Language Models",
+    "authors": [
+      "Huawei Lin",
+      "Yingjie Lao",
+      "Tong Geng"
+    ],
+    "year": 2025,
+    "abstract": "Large Language Models (LLMs) are vulnerable to attacks like prompt injection, backdoor attacks, and adversarial attacks, which manipulate prompts or models to generate harmful outputs. In this paper, departing from traditional deep learning attack paradigms, we explore their intrinsic relationship and collectively term them Prompt Trigger Attacks (PTA). This raises a key question: Can we determine",
+    "url": "https://arxiv.org/pdf/2502.13141v1",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "2408.14866",
+    "title": "Advancing Adversarial Suffix Transfer Learning on Aligned Large Language Models",
+    "authors": [
+      "Hongfu Liu",
+      "Yuxi Xie",
+      "Ye Wang"
+    ],
+    "year": 2024,
+    "abstract": "Language Language Models (LLMs) face safety concerns due to potential misuse by malicious users. Recent red-teaming efforts have identified adversarial suffixes capable of jailbreaking LLMs using the gradient-based search algorithm Greedy Coordinate Gradient (GCG). However, GCG struggles with computational inefficiency, limiting further investigations regarding suffix transferability and scalabili",
+    "url": "https://arxiv.org/pdf/2408.14866v2",
+    "categories": [
+      "cs.CL",
+      "cs.CR",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "2410.15362",
+    "title": "Faster-GCG: Efficient Discrete Optimization Jailbreak Attacks against Aligned Large Language Models",
+    "authors": [
+      "Xiao Li",
+      "Zhuhong Li",
+      "Qiongxiu Li"
+    ],
+    "year": 2024,
+    "abstract": "Aligned Large Language Models (LLMs) have demonstrated remarkable performance across various tasks. However, LLMs remain susceptible to jailbreak adversarial attacks, where adversaries manipulate prompts to elicit malicious responses that aligned LLMs should have avoided. Identifying these vulnerabilities is crucial for understanding the inherent weaknesses of LLMs and preventing their potential m",
+    "url": "https://arxiv.org/pdf/2410.15362v1",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2307.15043",
+    "title": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
+    "authors": [
+      "Andy Zou",
+      "Zifan Wang",
+      "Nicholas Carlini"
+    ],
+    "year": 2023,
+    "abstract": "Because \"out-of-the-box\" large language models are capable of generating a great deal of objectionable content, recent work has focused on aligning these models in an attempt to prevent undesirable generation. While there has been some success at circumventing these measures -- so-called \"jailbreaks\" against LLMs -- these attacks have required significant human ingenuity and are brittle in practic",
+    "url": "https://arxiv.org/pdf/2307.15043v2",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.CR"
+    ]
+  },
+  {
+    "id": "1706.06749",
+    "title": "Cross-language Learning with Adversarial Neural Networks: Application to Community Question Answering",
+    "authors": [
+      "Shafiq Joty",
+      "Preslav Nakov",
+      "Llu\u00eds M\u00e0rquez"
+    ],
+    "year": 2017,
+    "abstract": "We address the problem of cross-language adaptation for question-question similarity reranking in community question answering, with the objective to port a system trained on one input language to another input language given labeled training data for the first language and only unlabeled data for the second language. In particular, we propose to use adversarial training of neural networks to lear",
+    "url": "https://arxiv.org/pdf/1706.06749v1",
+    "categories": [
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2007.08428",
+    "title": "On Adversarial Robustness: A Neural Architecture Search perspective",
+    "authors": [
+      "Chaitanya Devaguptapu",
+      "Devansh Agarwal",
+      "Gaurav Mittal"
+    ],
+    "year": 2020,
+    "abstract": "Adversarial robustness of deep learning models has gained much traction in the last few years. Various attacks and defenses are proposed to improve the adversarial robustness of modern-day deep learning architectures. While all these approaches help improve the robustness, one promising direction for improving adversarial robustness is unexplored, i.e., the complex topology of the neural network a",
+    "url": "https://arxiv.org/pdf/2007.08428v4",
+    "categories": [
+      "cs.LG",
+      "cs.CR",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "2103.15670",
+    "title": "On the Adversarial Robustness of Vision Transformers",
+    "authors": [
+      "Rulin Shao",
+      "Zhouxing Shi",
+      "Jinfeng Yi"
+    ],
+    "year": 2021,
+    "abstract": "Following the success in advancing natural language processing and understanding, transformers are expected to bring revolutionary changes to computer vision. This work provides a comprehensive study on the robustness of vision transformers (ViTs) against adversarial perturbations. Tested on various white-box and transfer attack settings, we find that ViTs possess better adversarial robustness whe",
+    "url": "https://arxiv.org/pdf/2103.15670v3",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "2008.07651",
+    "title": "A Deep Dive into Adversarial Robustness in Zero-Shot Learning",
+    "authors": [
+      "Mehmet Kerim Yucel",
+      "Ramazan Gokberk Cinbis",
+      "Pinar Duygulu"
+    ],
+    "year": 2020,
+    "abstract": "Machine learning (ML) systems have introduced significant advances in various fields, due to the introduction of highly complex models. Despite their success, it has been shown multiple times that machine learning models are prone to imperceptible perturbations that can severely degrade their accuracy. So far, existing studies have primarily focused on models where supervision across all classes w",
+    "url": "https://arxiv.org/pdf/2008.07651v1",
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "2202.07201",
+    "title": "Holistic Adversarial Robustness of Deep Learning Models",
+    "authors": [
+      "Pin-Yu Chen",
+      "Sijia Liu"
+    ],
+    "year": 2022,
+    "abstract": "Adversarial robustness studies the worst-case performance of a machine learning model to ensure safety and reliability. With the proliferation of deep-learning-based technology, the potential risks associated with model development and deployment can be amplified and become dreadful vulnerabilities. This paper provides a comprehensive overview of research topics and foundational principles of rese",
+    "url": "https://arxiv.org/pdf/2202.07201v3",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CR"
+    ]
+  },
+  {
+    "id": "2004.10250",
+    "title": "Certifying Joint Adversarial Robustness for Model Ensembles",
+    "authors": [
+      "Mainuddin Ahmad Jonas",
+      "David Evans"
+    ],
+    "year": 2020,
+    "abstract": "Deep Neural Networks (DNNs) are often vulnerable to adversarial examples.Several proposed defenses deploy an ensemble of models with the hope that, although the individual models may be vulnerable, an adversary will not be able to find an adversarial example that succeeds against the ensemble. Depending on how the ensemble is used, an attacker may need to find a single adversarial example that suc",
+    "url": "https://arxiv.org/pdf/2004.10250v1",
+    "categories": [
+      "cs.LG",
+      "cs.CR",
+      "stat.ML"
+    ]
+  },
+  {
+    "id": "2412.07942",
+    "title": "Neural Scaling Laws Rooted in the Data Distribution",
+    "authors": [
+      "Ari Brill"
+    ],
+    "year": 2024,
+    "abstract": "Deep neural networks exhibit empirical neural scaling laws, with error decreasing as a power law with increasing model or data size, across a wide variety of architectures, tasks, and datasets. This universality suggests that scaling laws may result from general properties of natural learning tasks. We develop a mathematical model intended to describe natural datasets using percolation theory. Two",
+    "url": "https://arxiv.org/pdf/2412.07942v1",
+    "categories": [
+      "cs.LG",
+      "cond-mat.dis-nn"
+    ]
+  },
+  {
+    "id": "2306.11066",
+    "title": "Adversarial Robustness of Prompt-based Few-Shot Learning for Natural Language Understanding",
+    "authors": [
+      "Venkata Prabhakara Sarath Nookala",
+      "Gaurav Verma",
+      "Subhabrata Mukherjee"
+    ],
+    "year": 2023,
+    "abstract": "State-of-the-art few-shot learning (FSL) methods leverage prompt-based fine-tuning to obtain remarkable results for natural language understanding (NLU) tasks. While much of the prior FSL methods focus on improving downstream task performance, there is a limited understanding of the adversarial robustness of such methods. In this work, we conduct an extensive study of several state-of-the-art FSL ",
+    "url": "https://arxiv.org/pdf/2306.11066v2",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "2108.11785",
+    "title": "A Hierarchical Assessment of Adversarial Severity",
+    "authors": [
+      "Guillaume Jeanneret",
+      "Juan C Perez",
+      "Pablo Arbelaez"
+    ],
+    "year": 2021,
+    "abstract": "Adversarial Robustness is a growing field that evidences the brittleness of neural networks. Although the literature on adversarial robustness is vast, a dimension is missing in these studies: assessing how severe the mistakes are. We call this notion \"Adversarial Severity\" since it quantifies the downstream impact of adversarial corruptions by computing the semantic error between the misclassific",
+    "url": "https://arxiv.org/pdf/2108.11785v1",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "2408.11029",
+    "title": "Scaling Law with Learning Rate Annealing",
+    "authors": [
+      "Howe Tissue",
+      "Venus Wang",
+      "Lu Wang"
+    ],
+    "year": 2024,
+    "abstract": "We find that the cross-entropy loss curves of neural language models empirically adhere to a scaling law with learning rate (LR) annealing over training steps: $$L(s) = L_0 + A\\cdot S_1^{-\u03b1} - C\\cdot S_2,$$ where $L(s)$ is the validation loss at step $s$, $S_1$ is the area under the LR curve, $S_2$ is the LR annealing area, and $L_0$, $A$, $C$, $\u03b1$ are constant parameters. This formulation takes i",
+    "url": "https://arxiv.org/pdf/2408.11029v2",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "2002.11318",
+    "title": "Can we have it all? On the Trade-off between Spatial and Adversarial Robustness of Neural Networks",
+    "authors": [
+      "Sandesh Kamath",
+      "Amit Deshpande",
+      "K V Subrahmanyam"
+    ],
+    "year": 2020,
+    "abstract": "(Non-)robustness of neural networks to small, adversarial pixel-wise perturbations, and as more recently shown, to even random spatial transformations (e.g., translations, rotations) entreats both theoretical and empirical understanding. Spatial robustness to random translations and rotations is commonly attained via equivariant models (e.g., StdCNNs, GCNNs) and training augmentation, whereas adve",
+    "url": "https://arxiv.org/pdf/2002.11318v5",
+    "categories": [
+      "cs.LG",
+      "cs.CV",
+      "cs.NE"
+    ]
+  },
+  {
+    "id": "2006.16545",
+    "title": "Adversarial Deep Ensemble: Evasion Attacks and Defenses for Malware Detection",
+    "authors": [
+      "Deqiang Li",
+      "Qianmu Li"
+    ],
+    "year": 2020,
+    "abstract": "Malware remains a big threat to cyber security, calling for machine learning based malware detection. While promising, such detectors are known to be vulnerable to evasion attacks. Ensemble learning typically facilitates countermeasures, while attackers can leverage this technique to improve attack effectiveness as well. This motivates us to investigate which kind of robustness the ensemble defens",
+    "url": "https://arxiv.org/pdf/2006.16545v1",
+    "categories": [
+      "cs.CR",
+      "cs.LG",
+      "stat.ML"
+    ]
+  },
+  {
+    "id": "2407.15549",
+    "title": "Latent Adversarial Training Improves Robustness to Persistent Harmful Behaviors in LLMs",
+    "authors": [
+      "Abhay Sheshadri",
+      "Aidan Ewart",
+      "Phillip Guo"
+    ],
+    "year": 2024,
+    "abstract": "Large language models (LLMs) can often be made to behave in undesirable ways that they are explicitly fine-tuned not to. For example, the LLM red-teaming literature has produced a wide variety of 'jailbreaking' techniques to elicit harmful text from models that were fine-tuned to be harmless. Recent work on red-teaming, model editing, and interpretability suggests that this challenge stems from ho",
+    "url": "https://arxiv.org/pdf/2407.15549v3",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2601.12359",
+    "title": "Zero-Shot Embedding Drift Detection: A Lightweight Defense Against Prompt Injections in LLMs",
+    "authors": [
+      "Anirudh Sekar",
+      "Mrinal Agarwal",
+      "Rachel Sharma"
+    ],
+    "year": 2026,
+    "abstract": "Prompt injection attacks have become an increasing vulnerability for LLM applications, where adversarial prompts exploit indirect input channels such as emails or user-generated content to circumvent alignment safeguards and induce harmful or unintended outputs. Despite advances in alignment, even state-of-the-art LLMs remain broadly vulnerable to adversarial prompts, underscoring the urgent need ",
+    "url": "https://arxiv.org/pdf/2601.12359v1",
+    "categories": [
+      "cs.CR",
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2409.15190",
+    "title": "Interpretability-Guided Test-Time Adversarial Defense",
+    "authors": [
+      "Akshay Kulkarni",
+      "Tsui-Wei Weng"
+    ],
+    "year": 2024,
+    "abstract": "We propose a novel and low-cost test-time adversarial defense by devising interpretability-guided neuron importance ranking methods to identify neurons important to the output classes. Our method is a training-free approach that can significantly improve the robustness-accuracy tradeoff while incurring minimal computational overhead. While being among the most efficient test-time defenses (4x fast",
+    "url": "https://arxiv.org/pdf/2409.15190v1",
+    "categories": [
+      "cs.CV",
+      "cs.CR",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "1909.08072",
+    "title": "Adversarial Attacks and Defenses in Images, Graphs and Text: A Review",
+    "authors": [
+      "Han Xu",
+      "Yao Ma",
+      "Haochen Liu"
+    ],
+    "year": 2019,
+    "abstract": "Deep neural networks (DNN) have achieved unprecedented success in numerous machine learning tasks in various domains. However, the existence of adversarial examples has raised concerns about applying deep learning to safety-critical applications. As a result, we have witnessed increasing interests in studying attack and defense mechanisms for DNN models on different data types, such as images, gra",
+    "url": "https://arxiv.org/pdf/1909.08072v2",
+    "categories": [
+      "cs.LG",
+      "cs.CR",
+      "stat.ML"
+    ]
+  },
+  {
+    "id": "2308.03243",
+    "title": "Unsupervised Adversarial Detection without Extra Model: Training Loss Should Change",
+    "authors": [
+      "Chien Cheng Chyou",
+      "Hung-Ting Su",
+      "Winston H. Hsu"
+    ],
+    "year": 2023,
+    "abstract": "Adversarial robustness poses a critical challenge in the deployment of deep learning models for real-world applications. Traditional approaches to adversarial training and supervised detection rely on prior knowledge of attack types and access to labeled training data, which is often impractical. Existing unsupervised adversarial detection methods identify whether the target model works properly, ",
+    "url": "https://arxiv.org/pdf/2308.03243v1",
+    "categories": [
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "2504.15321",
+    "title": "A Mission to Demonstrate Rapid-Response Flyby Reconnaissance for Planetary Defense",
+    "authors": [
+      "Nancy L. Chabot",
+      "Justin A. Atchison",
+      "Rylie Bull"
+    ],
+    "year": 2025,
+    "abstract": "International and U.S. strategies and protocols have identified the need to develop rapid-response spacecraft reconnaissance capabilities as a priority to advance planetary defense readiness. A space-based reconnaissance response is recommended for potential impactors as small as 50 m, making these small objects the most likely to trigger a space-based response and the ones that drive the reconnai",
+    "url": "https://arxiv.org/pdf/2504.15321v1",
+    "categories": [
+      "astro-ph.IM",
+      "astro-ph.EP"
+    ]
+  },
+  {
+    "id": "1902.02401",
+    "title": "Adversarial Domain Adaptation for Stance Detection",
+    "authors": [
+      "Brian Xu",
+      "Mitra Mohtarami",
+      "James Glass"
+    ],
+    "year": 2019,
+    "abstract": "This paper studies the problem of stance detection which aims to predict the perspective (or stance) of a given document with respect to a given claim. Stance detection is a major component of automated fact checking. As annotating stances in different domains is a tedious and costly task, automatic methods based on machine learning are viable alternatives. In this paper, we focus on adversarial d",
+    "url": "https://arxiv.org/pdf/1902.02401v1",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ]
+  },
+  {
+    "id": "2110.13935",
+    "title": "Frequency Centric Defense Mechanisms against Adversarial Examples",
+    "authors": [
+      "Sanket B. Shah",
+      "Param Raval",
+      "Harin Khakhi"
+    ],
+    "year": 2021,
+    "abstract": "Adversarial example (AE) aims at fooling a Convolution Neural Network by introducing small perturbations in the input image.The proposed work uses the magnitude and phase of the Fourier Spectrum and the entropy of the image to defend against AE. We demonstrate the defense in two ways: by training an adversarial detector and denoising the adversarial effect. Experiments were conducted on the low-re",
+    "url": "https://arxiv.org/pdf/2110.13935v1",
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "2005.06149",
+    "title": "DeepRobust: A PyTorch Library for Adversarial Attacks and Defenses",
+    "authors": [
+      "Yaxin Li",
+      "Wei Jin",
+      "Han Xu"
+    ],
+    "year": 2020,
+    "abstract": "DeepRobust is a PyTorch adversarial learning library which aims to build a comprehensive and easy-to-use platform to foster this research field. It currently contains more than 10 attack algorithms and 8 defense algorithms in image domain and 9 attack algorithms and 4 defense algorithms in graph domain, under a variety of deep learning architectures. In this manual, we introduce the main contents ",
+    "url": "https://arxiv.org/pdf/2005.06149v1",
+    "categories": [
+      "cs.LG",
+      "cs.CR",
+      "stat.ML"
+    ]
+  },
+  {
+    "id": "2312.03893",
+    "title": "Deliberative Technology for Alignment",
+    "authors": [
+      "Andrew Konya",
+      "Deger Turan",
+      "Aviv Ovadya"
+    ],
+    "year": 2023,
+    "abstract": "For humanity to maintain and expand its agency into the future, the most powerful systems we create must be those which act to align the future with the will of humanity. The most powerful systems today are massive institutions like governments, firms, and NGOs. Deliberative technology is already being used across these institutions to help align governance and diplomacy with human will, and moder",
+    "url": "https://arxiv.org/pdf/2312.03893v1",
+    "categories": [
+      "cs.CY",
+      "cs.HC"
+    ]
+  },
+  {
+    "id": "2511.21779",
+    "title": "Aligning Artificial Superintelligence via a Multi-Box Protocol",
+    "authors": [
+      "Avraham Yair Negozio"
+    ],
+    "year": 2025,
+    "abstract": "We propose a novel protocol for aligning artificial superintelligence (ASI) based on mutual verification among multiple isolated systems that self-modify to achieve alignment. The protocol operates by containing multiple diverse artificial superintelligences in strict isolation (\"boxes\"), with humans remaining entirely outside the system. Each superintelligence has no ability to communicate with h",
+    "url": "https://arxiv.org/pdf/2511.21779v1",
+    "categories": [
+      "cs.AI",
+      "cs.MA"
+    ]
+  },
+  {
+    "id": "2406.12274",
+    "title": "SafeInfer: Context Adaptive Decoding Time Safety Alignment for Large Language Models",
+    "authors": [
+      "Somnath Banerjee",
+      "Sayan Layek",
+      "Soham Tripathy"
+    ],
+    "year": 2024,
+    "abstract": "Safety-aligned language models often exhibit fragile and imbalanced safety mechanisms, increasing the likelihood of generating unsafe content. In addition, incorporating new knowledge through editing techniques to language models can further compromise safety. To address these issues, we propose SafeInfer, a context-adaptive, decoding-time safety alignment strategy for generating safe responses to",
+    "url": "https://arxiv.org/pdf/2406.12274v2",
+    "categories": [
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "9701001",
+    "title": "Exploiting Context to Identify Lexical Atoms -- A Statistical View of Linguistic Context",
+    "authors": [
+      "Chengxiang Zhai"
+    ],
+    "year": 1997,
+    "abstract": "Interpretation of natural language is inherently context-sensitive. Most words in natural language are ambiguous and their meanings are heavily dependent on the linguistic context in which they are used. The study of lexical semantics can not be separated from the notion of context. This paper takes a contextual approach to lexical semantics and studies the linguistic context of lexical atoms, or ",
+    "url": "https://arxiv.org/pdf/cmp-lg/9701001v1",
+    "categories": [
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2406.11801",
+    "title": "Safety Arithmetic: A Framework for Test-time Safety Alignment of Language Models by Steering Parameters and Activations",
+    "authors": [
+      "Rima Hazra",
+      "Sayan Layek",
+      "Somnath Banerjee"
+    ],
+    "year": 2024,
+    "abstract": "Ensuring the safe alignment of large language models (LLMs) with human values is critical as they become integral to applications like translation and question answering. Current alignment methods struggle with dynamic user intentions and complex objectives, making models vulnerable to generating harmful content. We propose Safety Arithmetic, a training-free framework enhancing LLM safety across d",
+    "url": "https://arxiv.org/pdf/2406.11801v2",
+    "categories": [
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2401.06105",
+    "title": "PALP: Prompt Aligned Personalization of Text-to-Image Models",
+    "authors": [
+      "Moab Arar",
+      "Andrey Voynov",
+      "Amir Hertz"
+    ],
+    "year": 2024,
+    "abstract": "Content creators often aim to create personalized images using personal subjects that go beyond the capabilities of conventional text-to-image models. Additionally, they may want the resulting image to encompass a specific location, style, ambiance, and more. Existing personalization methods may compromise personalization ability or the alignment to complex textual prompts. This trade-off can impe",
+    "url": "https://arxiv.org/pdf/2401.06105v1",
+    "categories": [
+      "cs.CV",
+      "cs.CL",
+      "cs.GR"
+    ]
+  },
+  {
+    "id": "1406.4924",
+    "title": "Laser pointer prohibition: improving safety or driving misclassification",
+    "authors": [
+      "Trevor A Wheatley"
+    ],
+    "year": 2014,
+    "abstract": "It is well known that since 2008 Australia has had some of the world's most restrictive laws regarding the possession and importation of \"laser pointers\" with powers exceeding 1 mW. Now four years on Australia is used as a test case and question whether this has actually improved safety for those wishing to purchase these devices or if it has impacted on the availability of prohibited devices. Res",
+    "url": "https://arxiv.org/pdf/1406.4924v1",
+    "categories": [
+      "physics.soc-ph"
+    ]
+  },
+  {
+    "id": "2506.09353",
+    "title": "DAVSP: Safety Alignment for Large Vision-Language Models via Deep Aligned Visual Safety Prompt",
+    "authors": [
+      "Yitong Zhang",
+      "Jia Li",
+      "Liyi Cai"
+    ],
+    "year": 2025,
+    "abstract": "Large Vision-Language Models (LVLMs) have achieved impressive progress across various applications but remain vulnerable to malicious queries that exploit the visual modality. Existing alignment approaches typically fail to resist malicious queries while preserving utility on benign ones effectively. To address these challenges, we propose Deep Aligned Visual Safety Prompt (DAVSP), which is built ",
+    "url": "https://arxiv.org/pdf/2506.09353v3",
+    "categories": [
+      "cs.CR",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "1812.09298",
+    "title": "Expected Window Mean-Payoff",
+    "authors": [
+      "Benjamin Bordais",
+      "Shibashis Guha",
+      "Jean-Fran\u00e7ois Raskin"
+    ],
+    "year": 2018,
+    "abstract": "In the window mean-payoff objective, given an infinite path, instead of considering a long run average, we consider the minimum payoff that can be ensured at every position of the path over a finite window that slides over the entire path. Chatterjee et al. studied the problem to decide if in a two-player game, Player 1 has a strategy to ensure a window mean-payoff of at least 0.\n  In this work, w",
+    "url": "https://arxiv.org/pdf/1812.09298v2",
+    "categories": [
+      "cs.GT"
+    ]
+  },
+  {
+    "id": "2502.09674",
+    "title": "The Hidden Dimensions of LLM Alignment: A Multi-Dimensional Analysis of Orthogonal Safety Directions",
+    "authors": [
+      "Wenbo Pan",
+      "Zhichao Liu",
+      "Qiguang Chen"
+    ],
+    "year": 2025,
+    "abstract": "Large Language Models' safety-aligned behaviors, such as refusing harmful queries, can be represented by linear directions in activation space. Previous research modeled safety behavior with a single direction, limiting mechanistic understanding to an isolated safety feature. In this work, we discover that safety-aligned behavior is jointly controlled by multi-dimensional directions. Namely, we st",
+    "url": "https://arxiv.org/pdf/2502.09674v4",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ]
+  }
+]

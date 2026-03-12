@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "models": [
+    "gpt-4.1-mini",
+    "gpt-4.1-nano"
+  ],
+  "tasks": [
+    "language_constraint",
+    "format_constraint",
+    "topic_constraint",
+    "persona_constraint",
+    "length_constraint",
+    "refusal_constraint"
+  ],
+  "total_api_calls": 972,
+  "timestamp": "2026-03-12T03:42:20.325696"
+}

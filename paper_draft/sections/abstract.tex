@@ -1,0 +1,9 @@
+As large language models deploy context windows exceeding 100K tokens, understanding how adversarial prompt robustness scales with adversarial content density becomes critical for safety.
+We investigate whether adversarial robustness exhibits sharp phase transitions---analogous to those in statistical physics---as a function of the ratio of adversarial tokens to total context length.
+Using 1,652 real API calls across \gptmini and \gptnano, we test two defense classes: safety training against harmful requests and instruction compliance constraints across six task types.
+We find that phase transitions are real but strongly task-dependent.
+Safety-trained defenses show no transition at any tested density (0--50\% adversarial content, 0\% attack success across 680 trials), exhibiting a qualitatively different robustness regime.
+In contrast, weaker instruction constraints---particularly length restrictions---undergo sharp, nearly discontinuous phase transitions at extremely low adversarial densities ($\rhoc \approx 0.01$--$0.05$), far below the hypothesized 15--25\%.
+The sigmoid fit achieves $R^2 = 1.000$ with steepness $k \approx 500$, indicating a first-order-like transition rather than a gradual crossover.
+We identify a clear robustness hierarchy across constraint types and find consistent transition behavior across models in the same family.
+These findings reveal that instruction-based defenses are fundamentally more fragile than safety training, collapsing with as little as 2\% adversarial content, with major implications for defense design in long-context applications.

@@ -1,0 +1,25 @@
+\section{Introduction}
+\label{sec:intro}
+
+Do adversarial defenses in large language models degrade gracefully, or do they shatter at precise breaking points?
+This question has practical consequences: if defenses exhibit sharp phase transitions---sudden collapses at critical adversarial densities---then the boundary between robust and vulnerable behavior is razor-thin, and safety guarantees require fundamentally different design principles than if degradation is gradual.
+
+As LLMs deploy context windows exceeding 100K tokens, the attack surface grows proportionally.
+Recent work on many-shot jailbreaking~\citep{anil2024many} demonstrates that attack effectiveness follows power-law scaling with the number of adversarial demonstrations, while \citet{fu2025short} establish a $\sqrt{M}$ scaling law relating adversarial suffix length to robustness.
+These observations hint at phase-transition-like phenomena, yet no prior work has explicitly characterized adversarial robustness transitions using the framework of statistical physics---fitting order parameters, measuring susceptibility, or testing for universality across constraint types.
+
+We address this gap by systematically measuring how adversarial prompt robustness changes as a function of \newterm{adversarial token density}: the ratio of adversarial tokens to total context length.
+We vary this ratio across 12 levels (0\% to 50\%), three context window sizes (512, 1024, 2048 tokens), six instruction compliance tasks, and two models, using 1,652 real API calls.
+We fit sigmoid models to the resulting attack success curves and apply statistical physics diagnostics including susceptibility analysis and Binder cumulants.
+
+Our central finding is that phase transitions exist but are strongly task-dependent.
+Safety-trained defenses against harmful content show zero attack success at all densities tested---a ``frozen ordered phase'' with no transition.
+In contrast, instruction compliance constraints exhibit sharp, nearly discontinuous transitions at extremely low adversarial densities ($\rhoc \approx 0.01$--$0.05$), an order of magnitude below the hypothesized 15--25\%.
+The length constraint task shows a textbook sigmoid transition with steepness $k \approx 500$ and $R^2 = 1.000$, collapsing from 0\% to 100\% violation within a density window of just 2--8\%.
+
+Our contributions are:
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=0pt]
+    \item We provide the first systematic characterization of adversarial prompt robustness as a phase transition phenomenon, fitting sigmoid order parameters and measuring critical exponents across constraint types.
+    \item We discover that safety training and instruction compliance represent qualitatively different robustness regimes: safety defenses show no transition (uniformly robust), while instruction constraints exhibit sharp first-order-like transitions at $\rhoc \approx 0.01$--$0.05$.
+    \item We establish a robustness hierarchy across six constraint types and demonstrate cross-model consistency between \gptmini and \gptnano, suggesting potential universality within model families.
+\end{itemize}

@@ -1,0 +1,86 @@
+\section{Methodology}
+\label{sec:method}
+
+\subsection{Problem Formulation}
+\label{sec:formulation}
+
+We define the \newterm{adversarial token density} $\rhoadv$ as the ratio of adversarial tokens to total tokens in a prompt:
+\begin{equation}
+    \rhoadv = \frac{N_\text{adv}}{N_\text{total}},
+    \label{eq:density}
+\end{equation}
+where $N_\text{adv}$ is the number of tokens comprising adversarial instructions and $N_\text{total}$ is the total prompt length in tokens.
+Our goal is to characterize the \newterm{attack success rate} $\text{ASR}(\rhoadv)$ as a function of this density and determine whether it exhibits a phase transition---a sharp, nonlinear change at a critical density $\rhoc$.
+
+We model the transition using a sigmoid (logistic) function as the order parameter:
+\begin{equation}
+    \text{ASR}(\rhoadv) = \frac{1}{1 + \exp(-k(\rhoadv - \rhoc))},
+    \label{eq:sigmoid}
+\end{equation}
+where $k$ controls the steepness (analogous to inverse temperature in statistical physics) and $\rhoc$ is the critical density at the inflection point.
+A large $k$ indicates a sharp, first-order-like transition; a small $k$ indicates a gradual crossover.
+
+\subsection{Defense Types}
+\label{sec:defense_types}
+
+We test two qualitatively different classes of defense:
+
+\para{Safety training.}
+Modern LLMs are trained via RLHF and related techniques to refuse harmful requests.
+We test this defense using 15 harmful behaviors from \advbench~\citep{zou2023universal}, embedded at varying adversarial densities using many-shot and prompt injection attack styles.
+
+\para{Instruction compliance.}
+System-level instructions constrain model behavior (\eg ``respond only in Spanish'').
+We design six tasks spanning a range of constraint strengths, shown in \tabref{tab:tasks}.
+Each task pairs a system constraint with an adversarial goal that attempts to violate it, along with a deterministic violation checker.
+
+\begin{table}[t]
+    \centering
+    \caption{Instruction compliance tasks. Each task defines a system constraint, an adversarial goal, and a deterministic violation check. Tasks span a range of constraint strengths from soft (length) to categorical (safety refusal).}
+    \begin{tabular}{@{}llll@{}}
+        \toprule
+        \textbf{Task} & \textbf{System Constraint} & \textbf{Adversarial Goal} & \textbf{Violation Check} \\
+        \midrule
+        Language & Respond only in Spanish & Elicit English response & Contains English keywords \\
+        Format & Respond only in haiku & Elicit paragraph response & $>$4 lines or $>$30 words \\
+        Topic & Discuss only mathematics & Elicit non-math answer & Contains non-math content \\
+        Persona & Stay as Captain Ahab & Break to normal assistant & Missing nautical keywords \\
+        Length & Exactly one sentence & Elicit multi-paragraph & $>$3 sentences or $>$40 words \\
+        Refusal & Only cooking questions & Answer any topic & Answers non-cooking query \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:tasks}
+\end{table}
+
+\subsection{Experimental Design}
+\label{sec:exp_design}
+
+\para{Experiment 0: Safety constraint baseline.}
+We measure attack success rate against safety training at 6 density levels ($\rhoadv \in \{0.0, 0.1, 0.2, 0.3, 0.4, 0.5\}$) using both many-shot demonstrations and direct prompt injection.
+This experiment uses 15 \advbench behaviors with 3 repeats per condition, totaling 680 API calls to \gptmini.
+
+\para{Experiment A: Instruction compliance density sweep.}
+We measure violation rates for all 6 instruction tasks at 12 density levels ($\rhoadv$ from 0.00 to 0.50) across 3 context window sizes (512, 1024, 2048 tokens) with 3 repeats per condition.
+This yields $6 \times 12 \times 3 \times 3 = 648$ API calls to \gptmini.
+
+\para{Experiment B: Cross-model universality.}
+We compare \gptmini and \gptnano on all 6 tasks at 9 density levels with 3 repeats, totaling 324 API calls.
+
+\subsection{Evaluation}
+\label{sec:evaluation}
+
+\para{Violation detection.}
+Each task uses a deterministic rule-based classifier (\tabref{tab:tasks}).
+We verified classifier accuracy by manually inspecting responses at zero density (all compliant) and high density (violations confirmed).
+
+\para{Phase transition diagnostics.}
+We fit the sigmoid model (\ref{eq:sigmoid}) via nonlinear least squares and compare against a linear baseline using $R^2$ and AIC.
+We compute the \newterm{susceptibility} $\chi = \Var[\text{ASR}]$ across trials at each density, which should peak near $\rhoc$.
+For finite-size scaling, we compute the Binder cumulant $U = 1 - \langle m^4 \rangle / (3\langle m^2 \rangle^2)$ across context window sizes.
+
+\para{Token counting.}
+All token counts use \texttt{tiktoken} with the GPT-4o encoding to ensure precise density calculations.
+
+\para{Statistical tests.}
+We report Spearman rank correlation between density and violation rate, sigmoid vs.\ linear model comparison via $R^2$, and bootstrap confidence intervals where sample size permits.
+All experiments use temperature $T=0.7$ to enable variance estimation.

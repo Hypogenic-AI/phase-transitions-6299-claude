@@ -1,0 +1,27 @@
+{
+  "success": true,
+  "stages": {
+    "resource_finder": {
+      "success": true,
+      "completion_marker": "/workspaces/phase-transitions-6299-claude/.resource_finder_complete",
+      "outputs": {
+        "literature_review": "/workspaces/phase-transitions-6299-claude/literature_review.md",
+        "resources_catalog": "/workspaces/phase-transitions-6299-claude/resources.md",
+        "papers_dir": "/workspaces/phase-transitions-6299-claude/papers",
+        "datasets_dir": "/workspaces/phase-transitions-6299-claude/datasets",
+        "code_dir": "/workspaces/phase-transitions-6299-claude/code"
+      },
+      "log_file": "/workspaces/phase-transitions-6299-claude/logs/resource_finder_claude.log",
+      "transcript_file": "/workspaces/phase-transitions-6299-claude/logs/resource_finder_claude_transcript.jsonl",
+      "elapsed_time": 643.5493280887604
+    },
+    "experiment_runner": {
+      "success": true,
+      "return_code": 0,
+      "elapsed_time": 2516.7224445343018,
+      "log_file": "/workspaces/phase-transitions-6299-claude/logs/execution_claude.log",
+      "transcript_file": "/workspaces/phase-transitions-6299-claude/logs/execution_claude_transcript.jsonl"
+    }
+  },
+  "work_dir": "/workspaces/phase-transitions-6299-claude"
+}

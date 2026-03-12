@@ -1,0 +1,1344 @@
+[
+  {
+    "id": "2306.11066",
+    "title": "Adversarial Robustness of Prompt-based Few-Shot Learning for Natural Language Understanding",
+    "authors": [
+      "Venkata Prabhakara Sarath Nookala",
+      "Gaurav Verma",
+      "Subhabrata Mukherjee"
+    ],
+    "year": 2023,
+    "abstract": "State-of-the-art few-shot learning (FSL) methods leverage prompt-based fine-tuning to obtain remarkable results for natural language understanding (NLU) tasks. While much of the prior FSL methods focus on improving downstream task performance, there is a limited understanding of the adversarial robu",
+    "url": "https://arxiv.org/pdf/2306.11066v2",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "2407.15549",
+    "title": "Latent Adversarial Training Improves Robustness to Persistent Harmful Behaviors in LLMs",
+    "authors": [
+      "Abhay Sheshadri",
+      "Aidan Ewart",
+      "Phillip Guo"
+    ],
+    "year": 2024,
+    "abstract": "Large language models (LLMs) can often be made to behave in undesirable ways that they are explicitly fine-tuned not to. For example, the LLM red-teaming literature has produced a wide variety of 'jailbreaking' techniques to elicit harmful text from models that were fine-tuned to be harmless. Recent",
+    "url": "https://arxiv.org/pdf/2407.15549v3",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2504.07887",
+    "title": "Benchmarking Adversarial Robustness to Bias Elicitation in Large Language Models: Scalable Automated Assessment with LLM-as-a-Judge",
+    "authors": [
+      "Riccardo Cantini",
+      "Alessio Orsino",
+      "Massimo Ruggiero"
+    ],
+    "year": 2025,
+    "abstract": "The growing integration of Large Language Models (LLMs) into critical societal domains has raised concerns about embedded biases that can perpetuate stereotypes and undermine fairness. Such biases may stem from historical inequalities in training data, linguistic imbalances, or adversarial manipulat",
+    "url": "https://arxiv.org/pdf/2504.07887v2",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2502.13141",
+    "title": "UniGuardian: A Unified Defense for Detecting Prompt Injection, Backdoor Attacks and Adversarial Attacks in Large Language Models",
+    "authors": [
+      "Huawei Lin",
+      "Yingjie Lao",
+      "Tong Geng"
+    ],
+    "year": 2025,
+    "abstract": "Large Language Models (LLMs) are vulnerable to attacks like prompt injection, backdoor attacks, and adversarial attacks, which manipulate prompts or models to generate harmful outputs. In this paper, departing from traditional deep learning attack paradigms, we explore their intrinsic relationship a",
+    "url": "https://arxiv.org/pdf/2502.13141v1",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "2007.08428",
+    "title": "On Adversarial Robustness: A Neural Architecture Search perspective",
+    "authors": [
+      "Chaitanya Devaguptapu",
+      "Devansh Agarwal",
+      "Gaurav Mittal"
+    ],
+    "year": 2020,
+    "abstract": "Adversarial robustness of deep learning models has gained much traction in the last few years. Various attacks and defenses are proposed to improve the adversarial robustness of modern-day deep learning architectures. While all these approaches help improve the robustness, one promising direction fo",
+    "url": "https://arxiv.org/pdf/2007.08428v4",
+    "categories": [
+      "cs.LG",
+      "cs.CR",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "2008.07651",
+    "title": "A Deep Dive into Adversarial Robustness in Zero-Shot Learning",
+    "authors": [
+      "Mehmet Kerim Yucel",
+      "Ramazan Gokberk Cinbis",
+      "Pinar Duygulu"
+    ],
+    "year": 2020,
+    "abstract": "Machine learning (ML) systems have introduced significant advances in various fields, due to the introduction of highly complex models. Despite their success, it has been shown multiple times that machine learning models are prone to imperceptible perturbations that can severely degrade their accura",
+    "url": "https://arxiv.org/pdf/2008.07651v1",
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "2103.15670",
+    "title": "On the Adversarial Robustness of Vision Transformers",
+    "authors": [
+      "Rulin Shao",
+      "Zhouxing Shi",
+      "Jinfeng Yi"
+    ],
+    "year": 2021,
+    "abstract": "Following the success in advancing natural language processing and understanding, transformers are expected to bring revolutionary changes to computer vision. This work provides a comprehensive study on the robustness of vision transformers (ViTs) against adversarial perturbations. Tested on various",
+    "url": "https://arxiv.org/pdf/2103.15670v3",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "2202.07201",
+    "title": "Holistic Adversarial Robustness of Deep Learning Models",
+    "authors": [
+      "Pin-Yu Chen",
+      "Sijia Liu"
+    ],
+    "year": 2022,
+    "abstract": "Adversarial robustness studies the worst-case performance of a machine learning model to ensure safety and reliability. With the proliferation of deep-learning-based technology, the potential risks associated with model development and deployment can be amplified and become dreadful vulnerabilities.",
+    "url": "https://arxiv.org/pdf/2202.07201v3",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CR"
+    ]
+  },
+  {
+    "id": "2004.10250",
+    "title": "Certifying Joint Adversarial Robustness for Model Ensembles",
+    "authors": [
+      "Mainuddin Ahmad Jonas",
+      "David Evans"
+    ],
+    "year": 2020,
+    "abstract": "Deep Neural Networks (DNNs) are often vulnerable to adversarial examples.Several proposed defenses deploy an ensemble of models with the hope that, although the individual models may be vulnerable, an adversary will not be able to find an adversarial example that succeeds against the ensemble. Depen",
+    "url": "https://arxiv.org/pdf/2004.10250v1",
+    "categories": [
+      "cs.LG",
+      "cs.CR",
+      "stat.ML"
+    ]
+  },
+  {
+    "id": "2108.11785",
+    "title": "A Hierarchical Assessment of Adversarial Severity",
+    "authors": [
+      "Guillaume Jeanneret",
+      "Juan C Perez",
+      "Pablo Arbelaez"
+    ],
+    "year": 2021,
+    "abstract": "Adversarial Robustness is a growing field that evidences the brittleness of neural networks. Although the literature on adversarial robustness is vast, a dimension is missing in these studies: assessing how severe the mistakes are. We call this notion \"Adversarial Severity\" since it quantifies the d",
+    "url": "https://arxiv.org/pdf/2108.11785v1",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "2002.11318",
+    "title": "Can we have it all? On the Trade-off between Spatial and Adversarial Robustness of Neural Networks",
+    "authors": [
+      "Sandesh Kamath",
+      "Amit Deshpande",
+      "K V Subrahmanyam"
+    ],
+    "year": 2020,
+    "abstract": "(Non-)robustness of neural networks to small, adversarial pixel-wise perturbations, and as more recently shown, to even random spatial transformations (e.g., translations, rotations) entreats both theoretical and empirical understanding. Spatial robustness to random translations and rotations is com",
+    "url": "https://arxiv.org/pdf/2002.11318v5",
+    "categories": [
+      "cs.LG",
+      "cs.CV",
+      "cs.NE"
+    ]
+  },
+  {
+    "id": "2410.05451",
+    "title": "SecAlign: Defending Against Prompt Injection with Preference Optimization",
+    "authors": [
+      "Sizhe Chen",
+      "Arman Zharmagambetov",
+      "Saeed Mahloujifar"
+    ],
+    "year": 2024,
+    "abstract": "Large language models (LLMs) are becoming increasingly prevalent in modern software systems, interfacing between the user and the Internet to assist with tasks that require advanced language understanding. To accomplish these tasks, the LLM often uses external data sources such as user documents, we",
+    "url": "https://arxiv.org/pdf/2410.05451v3",
+    "categories": [
+      "cs.CR",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "2006.11604",
+    "title": "How do SGD hyperparameters in natural training affect adversarial robustness?",
+    "authors": [
+      "Sandesh Kamath",
+      "Amit Deshpande",
+      "K V Subrahmanyam"
+    ],
+    "year": 2020,
+    "abstract": "Learning rate, batch size and momentum are three important hyperparameters in the SGD algorithm. It is known from the work of Jastrzebski et al. arXiv:1711.04623 that large batch size training of neural networks yields models which do not generalize well. Yao et al. arXiv:1802.08241 observe that lar",
+    "url": "https://arxiv.org/pdf/2006.11604v1",
+    "categories": [
+      "cs.CV",
+      "cs.CR",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "1910.08108",
+    "title": "Enforcing Linearity in DNN succours Robustness and Adversarial Image Generation",
+    "authors": [
+      "Anindya Sarkar",
+      "Nikhil Kumar Gupta",
+      "Raghu Iyengar"
+    ],
+    "year": 2019,
+    "abstract": "Recent studies on the adversarial vulnerability of neural networks have shown that models trained with the objective of minimizing an upper bound on the worst-case loss over all possible adversarial perturbations improve robustness against adversarial attacks. Beside exploiting adversarial training ",
+    "url": "https://arxiv.org/pdf/1910.08108v2",
+    "categories": [
+      "cs.LG",
+      "cs.CV",
+      "stat.ML"
+    ]
+  },
+  {
+    "id": "2601.12359",
+    "title": "Zero-Shot Embedding Drift Detection: A Lightweight Defense Against Prompt Injections in LLMs",
+    "authors": [
+      "Anirudh Sekar",
+      "Mrinal Agarwal",
+      "Rachel Sharma"
+    ],
+    "year": 2026,
+    "abstract": "Prompt injection attacks have become an increasing vulnerability for LLM applications, where adversarial prompts exploit indirect input channels such as emails or user-generated content to circumvent alignment safeguards and induce harmful or unintended outputs. Despite advances in alignment, even s",
+    "url": "https://arxiv.org/pdf/2601.12359v1",
+    "categories": [
+      "cs.CR",
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2412.05892",
+    "title": "PBI-Attack: Prior-Guided Bimodal Interactive Black-Box Jailbreak Attack for Toxicity Maximization",
+    "authors": [
+      "Ruoxi Cheng",
+      "Yizhong Ding",
+      "Shuirong Cao"
+    ],
+    "year": 2024,
+    "abstract": "Understanding the vulnerabilities of Large Vision Language Models (LVLMs) to jailbreak attacks is essential for their responsible real-world deployment. Most previous work requires access to model gradients, or is based on human knowledge (prompt engineering) to complete jailbreak, and they hardly c",
+    "url": "https://arxiv.org/pdf/2412.05892v4",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2407.04295",
+    "title": "Jailbreak Attacks and Defenses Against Large Language Models: A Survey",
+    "authors": [
+      "Sibo Yi",
+      "Yule Liu",
+      "Zhen Sun"
+    ],
+    "year": 2024,
+    "abstract": "Large Language Models (LLMs) have performed exceptionally in various text-generative tasks, including question answering, translation, code completion, etc. However, the over-assistance of LLMs has raised the challenge of \"jailbreaking\", which induces the model to generate malicious responses agains",
+    "url": "https://arxiv.org/pdf/2407.04295v2",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2403.09513",
+    "title": "AdaShield: Safeguarding Multimodal Large Language Models from Structure-based Attack via Adaptive Shield Prompting",
+    "authors": [
+      "Yu Wang",
+      "Xiaogeng Liu",
+      "Yu Li"
+    ],
+    "year": 2024,
+    "abstract": "With the advent and widespread deployment of Multimodal Large Language Models (MLLMs), the imperative to ensure their safety has become increasingly pronounced. However, with the integration of additional modalities, MLLMs are exposed to new vulnerabilities, rendering them prone to structured-based ",
+    "url": "https://arxiv.org/pdf/2403.09513v1",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2403.00867",
+    "title": "Gradient Cuff: Detecting Jailbreak Attacks on Large Language Models by Exploring Refusal Loss Landscapes",
+    "authors": [
+      "Xiaomeng Hu",
+      "Pin-Yu Chen",
+      "Tsung-Yi Ho"
+    ],
+    "year": 2024,
+    "abstract": "Large Language Models (LLMs) are becoming a prominent generative AI tool, where the user enters a query and the LLM generates an answer. To reduce harm and misuse, efforts have been made to align these LLMs to human values using advanced training techniques such as Reinforcement Learning from Human ",
+    "url": "https://arxiv.org/pdf/2403.00867v3",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2507.05248",
+    "title": "Response Attack: Exploiting Contextual Priming to Jailbreak Large Language Models",
+    "authors": [
+      "Ziqi Miao",
+      "Lijun Li",
+      "Yuan Xiong"
+    ],
+    "year": 2025,
+    "abstract": "Contextual priming, where earlier stimuli covertly bias later judgments, offers an unexplored attack surface for large language models (LLMs). We uncover a contextual priming vulnerability in which the previous response in the dialogue can steer its subsequent behavior toward policy-violating conten",
+    "url": "https://arxiv.org/pdf/2507.05248v2",
+    "categories": [
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2402.13457",
+    "title": "A Comprehensive Study of Jailbreak Attack versus Defense for Large Language Models",
+    "authors": [
+      "Zihao Xu",
+      "Yi Liu",
+      "Gelei Deng"
+    ],
+    "year": 2024,
+    "abstract": "Large Language Models (LLMS) have increasingly become central to generating content with potential societal impacts. Notably, these models have demonstrated capabilities for generating content that could be deemed harmful. To mitigate these risks, researchers have adopted safety training techniques ",
+    "url": "https://arxiv.org/pdf/2402.13457v2",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2511.14423",
+    "title": "Unified Defense for Large Language Models against Jailbreak and Fine-Tuning Attacks in Education",
+    "authors": [
+      "Xin Yi",
+      "Yue Li",
+      "Dongsheng Shi"
+    ],
+    "year": 2025,
+    "abstract": "Large Language Models (LLMs) are increasingly integrated into educational applications. However, they remain vulnerable to jailbreak and fine-tuning attacks, which can compromise safety alignment and lead to harmful outputs. Existing studies mainly focus on general safety evaluations, with limited a",
+    "url": "https://arxiv.org/pdf/2511.14423v1",
+    "categories": [
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2410.20971",
+    "title": "BlueSuffix: Reinforced Blue Teaming for Vision-Language Models Against Jailbreak Attacks",
+    "authors": [
+      "Yunhan Zhao",
+      "Xiang Zheng",
+      "Lin Luo"
+    ],
+    "year": 2024,
+    "abstract": "In this paper, we focus on black-box defense for VLMs against jailbreak attacks. Existing black-box defense methods are either unimodal or bimodal. Unimodal methods enhance either the vision or language module of the VLM, while bimodal methods robustify the model through text-image representation re",
+    "url": "https://arxiv.org/pdf/2410.20971v2",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "2408.08464",
+    "title": "$\\textit{MMJ-Bench}$: A Comprehensive Study on Jailbreak Attacks and Defenses for Multimodal Large Language Models",
+    "authors": [
+      "Fenghua Weng",
+      "Yue Xu",
+      "Chengyan Fu"
+    ],
+    "year": 2024,
+    "abstract": "As deep learning advances, Large Language Models (LLMs) and their multimodal counterparts, Multimodal Large Language Models (MLLMs), have shown exceptional performance in many real-world tasks. However, MLLMs face significant security challenges, such as jailbreak attacks, where attackers attempt to",
+    "url": "https://arxiv.org/pdf/2408.08464v4",
+    "categories": [
+      "cs.CR"
+    ]
+  },
+  {
+    "id": "2508.16406",
+    "title": "Retrieval-Augmented Defense: Adaptive and Controllable Jailbreak Prevention for Large Language Models",
+    "authors": [
+      "Guangyu Yang",
+      "Jinghong Chen",
+      "Jingbiao Mei"
+    ],
+    "year": 2025,
+    "abstract": "Large Language Models (LLMs) remain vulnerable to jailbreak attacks, which attempt to elicit harmful responses from LLMs. The evolving nature and diversity of these attacks pose many challenges for defense systems, including (1) adaptation to counter emerging attack strategies without costly retrain",
+    "url": "https://arxiv.org/pdf/2508.16406v2",
+    "categories": [
+      "cs.CR",
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2402.15727",
+    "title": "LLMs Can Defend Themselves Against Jailbreaking in a Practical Manner: A Vision Paper",
+    "authors": [
+      "Daoyuan Wu",
+      "Shuai Wang",
+      "Yang Liu"
+    ],
+    "year": 2024,
+    "abstract": "Jailbreaking is an emerging adversarial attack that bypasses the safety alignment deployed in off-the-shelf large language models (LLMs). A considerable amount of research exists proposing more effective jailbreak attacks, including the recent Greedy Coordinate Gradient (GCG) attack, jailbreak templ",
+    "url": "https://arxiv.org/pdf/2402.15727v2",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2411.08410",
+    "title": "The VLLM Safety Paradox: Dual Ease in Jailbreak Attack and Defense",
+    "authors": [
+      "Yangyang Guo",
+      "Fangkai Jiao",
+      "Liqiang Nie"
+    ],
+    "year": 2024,
+    "abstract": "The vulnerability of Vision Large Language Models (VLLMs) to jailbreak attacks appears as no surprise. However, recent defense mechanisms against these attacks have reached near-saturation performance on benchmark evaluations, often with minimal effort. This \\emph{dual high performance} in both atta",
+    "url": "https://arxiv.org/pdf/2411.08410v2",
+    "categories": [
+      "cs.CR",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "2404.01318",
+    "title": "JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models",
+    "authors": [
+      "Patrick Chao",
+      "Edoardo Debenedetti",
+      "Alexander Robey"
+    ],
+    "year": 2024,
+    "abstract": "Jailbreak attacks cause large language models (LLMs) to generate harmful, unethical, or otherwise objectionable content. Evaluating these attacks presents a number of challenges, which the current collection of benchmarks and evaluation techniques do not adequately address. First, there is no clear ",
+    "url": "https://arxiv.org/pdf/2404.01318v5",
+    "categories": [
+      "cs.CR",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "2403.04783",
+    "title": "AutoDefense: Multi-Agent LLM Defense against Jailbreak Attacks",
+    "authors": [
+      "Yifan Zeng",
+      "Yiran Wu",
+      "Xiao Zhang"
+    ],
+    "year": 2024,
+    "abstract": "Despite extensive pre-training in moral alignment to prevent generating harmful information, large language models (LLMs) remain vulnerable to jailbreak attacks. In this paper, we propose AutoDefense, a multi-agent defense framework that filters harmful responses from LLMs. With the response-filteri",
+    "url": "https://arxiv.org/pdf/2403.04783v2",
+    "categories": [
+      "cs.LG",
+      "cs.CL",
+      "cs.CR"
+    ]
+  },
+  {
+    "id": "1309.6610",
+    "title": "Adversarial Multiple Access Channels with Individual Injection Rates",
+    "authors": [
+      "Lakshmi Anantharamu",
+      "Bogdan S. Chlebus",
+      "Mariusz A. Rokicki"
+    ],
+    "year": 2013,
+    "abstract": "We study deterministic distributed broadcasting in synchronous multiple-access channels. Packets are injected into $n$ nodes by a window-type adversary that is constrained by a window $w$ and injection rates individually assigned to all nodes. We investigate what queue size and packet latency can be",
+    "url": "https://arxiv.org/pdf/1309.6610v3",
+    "categories": [
+      "cs.DC",
+      "cs.NI"
+    ]
+  },
+  {
+    "id": "9701001",
+    "title": "Exploiting Context to Identify Lexical Atoms -- A Statistical View of Linguistic Context",
+    "authors": [
+      "Chengxiang Zhai"
+    ],
+    "year": 1997,
+    "abstract": "Interpretation of natural language is inherently context-sensitive. Most words in natural language are ambiguous and their meanings are heavily dependent on the linguistic context in which they are used. The study of lexical semantics can not be separated from the notion of context. This paper takes",
+    "url": "https://arxiv.org/pdf/cmp-lg/9701001v1",
+    "categories": [
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2104.09630",
+    "title": "Quaternion Generative Adversarial Networks",
+    "authors": [
+      "Eleonora Grassucci",
+      "Edoardo Cicero",
+      "Danilo Comminiello"
+    ],
+    "year": 2021,
+    "abstract": "Latest Generative Adversarial Networks (GANs) are gathering outstanding results through a large-scale training, thus employing models composed of millions of parameters requiring extensive computational capabilities. Building such huge models undermines their replicability and increases the training",
+    "url": "https://arxiv.org/pdf/2104.09630v2",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "1910.00068",
+    "title": "Role of Spatial Context in Adversarial Robustness for Object Detection",
+    "authors": [
+      "Aniruddha Saha",
+      "Akshayvarun Subramanya",
+      "Koninika Patil"
+    ],
+    "year": 2019,
+    "abstract": "The benefits of utilizing spatial context in fast object detection algorithms have been studied extensively. Detectors increase inference speed by doing a single forward pass per image which means they implicitly use contextual reasoning for their predictions. However, one can show that an adversary",
+    "url": "https://arxiv.org/pdf/1910.00068v3",
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "2402.13753",
+    "title": "LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens",
+    "authors": [
+      "Yiran Ding",
+      "Li Lyna Zhang",
+      "Chengruidong Zhang"
+    ],
+    "year": 2024,
+    "abstract": "Large context window is a desirable feature in large language models (LLMs). However, due to high fine-tuning costs, scarcity of long texts, and catastrophic values introduced by new token positions, current extended context windows are limited to around 128k tokens. This paper introduces LongRoPE t",
+    "url": "https://arxiv.org/pdf/2402.13753v1",
+    "categories": [
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "1812.09298",
+    "title": "Expected Window Mean-Payoff",
+    "authors": [
+      "Benjamin Bordais",
+      "Shibashis Guha",
+      "Jean-Fran\u00e7ois Raskin"
+    ],
+    "year": 2018,
+    "abstract": "In the window mean-payoff objective, given an infinite path, instead of considering a long run average, we consider the minimum payoff that can be ensured at every position of the path over a finite window that slides over the entire path. Chatterjee et al. studied the problem to decide if in a two-",
+    "url": "https://arxiv.org/pdf/1812.09298v2",
+    "categories": [
+      "cs.GT"
+    ]
+  },
+  {
+    "id": "2503.09202",
+    "title": "Token Weighting for Long-Range Language Modeling",
+    "authors": [
+      "Falko Helm",
+      "Nico Daheim",
+      "Iryna Gurevych"
+    ],
+    "year": 2025,
+    "abstract": "Many applications of large language models (LLMs) require long-context understanding, but models continue to struggle with such tasks. We hypothesize that conventional next-token prediction training could contribute to this, because each token is assigned equal weight. Yet, intuitively, the amount o",
+    "url": "https://arxiv.org/pdf/2503.09202v1",
+    "categories": [
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2509.19212",
+    "title": "Steering Multimodal Large Language Models Decoding for Context-Aware Safety",
+    "authors": [
+      "Zheyuan Liu",
+      "Zhangchen Xu",
+      "Guangyao Dou"
+    ],
+    "year": 2025,
+    "abstract": "Multimodal Large Language Models (MLLMs) are increasingly deployed in real-world applications, yet their ability to make context-aware safety decisions remains limited. Existing methods often fail to balance oversensitivity (unjustified refusals of benign queries) and undersensitivity (missed detect",
+    "url": "https://arxiv.org/pdf/2509.19212v1",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "1805.09012",
+    "title": "An Ontology-Based Reasoning Framework for Context-Aware Applications",
+    "authors": [
+      "Christoph Anderson",
+      "Isabel Suarez",
+      "Yaqian Xu"
+    ],
+    "year": 2018,
+    "abstract": "Context-aware applications process context information to support users in their daily tasks and routines. These applications can adapt their functionalities by aggregating context information through machine-learning and data processing algorithms, supporting users with recommendations or services ",
+    "url": "https://arxiv.org/pdf/1805.09012v1",
+    "categories": [
+      "cs.HC"
+    ]
+  },
+  {
+    "id": "2412.18171",
+    "title": "Token Highlighter: Inspecting and Mitigating Jailbreak Prompts for Large Language Models",
+    "authors": [
+      "Xiaomeng Hu",
+      "Pin-Yu Chen",
+      "Tsung-Yi Ho"
+    ],
+    "year": 2024,
+    "abstract": "Large Language Models (LLMs) are increasingly being integrated into services such as ChatGPT to provide responses to user queries. To mitigate potential harm and prevent misuse, there have been concerted efforts to align the LLMs with human values and legal compliance by incorporating various techni",
+    "url": "https://arxiv.org/pdf/2412.18171v2",
+    "categories": [
+      "cs.CR"
+    ]
+  },
+  {
+    "id": "2403.06428",
+    "title": "Intra-Section Code Cave Injection for Adversarial Evasion Attacks on Windows PE Malware File",
+    "authors": [
+      "Kshitiz Aryal",
+      "Maanak Gupta",
+      "Mahmoud Abdelsalam"
+    ],
+    "year": 2024,
+    "abstract": "Windows malware is predominantly available in cyberspace and is a prime target for deliberate adversarial evasion attacks. Although researchers have investigated the adversarial malware attack problem, a multitude of important questions remain unanswered, including (a) Are the existing techniques to",
+    "url": "https://arxiv.org/pdf/2403.06428v1",
+    "categories": [
+      "cs.CR"
+    ]
+  },
+  {
+    "id": "2505.18227",
+    "title": "Token Reduction Should Go Beyond Efficiency in Generative Models -- From Vision, Language to Multimodality",
+    "authors": [
+      "Zhenglun Kong",
+      "Yize Li",
+      "Fanhu Zeng"
+    ],
+    "year": 2025,
+    "abstract": "In Transformer architectures, tokens\\textemdash discrete units derived from raw data\\textemdash are formed by segmenting inputs into fixed-length chunks. Each token is then mapped to an embedding, enabling parallel attention computations while preserving the input's essential information. Due to the",
+    "url": "https://arxiv.org/pdf/2505.18227v3",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2507.06543",
+    "title": "Token Bottleneck: One Token to Remember Dynamics",
+    "authors": [
+      "Taekyung Kim",
+      "Dongyoon Han",
+      "Byeongho Heo"
+    ],
+    "year": 2025,
+    "abstract": "Deriving compact and temporally aware visual representations from dynamic scenes is essential for successful execution of sequential scene understanding tasks such as visual tracking and robotic manipulation. In this paper, we introduce Token Bottleneck (ToBo), a simple yet intuitive self-supervised",
+    "url": "https://arxiv.org/pdf/2507.06543v2",
+    "categories": [
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "1609.04846",
+    "title": "A Tutorial about Random Neural Networks in Supervised Learning",
+    "authors": [
+      "Sebasti\u00e1n Basterrech",
+      "Gerardo Rubino"
+    ],
+    "year": 2016,
+    "abstract": "Random Neural Networks (RNNs) are a class of Neural Networks (NNs) that can also be seen as a specific type of queuing network. They have been successfully used in several domains during the last 25 years, as queuing networks to analyze the performance of resource sharing in many engineering areas, ",
+    "url": "https://arxiv.org/pdf/1609.04846v1",
+    "categories": [
+      "cs.NE"
+    ]
+  },
+  {
+    "id": "1706.01619",
+    "title": "Driven spin wave modes in XY ferromagnet: Nonequilibrium phase transition",
+    "authors": [
+      "Muktish Acharyya"
+    ],
+    "year": 2017,
+    "abstract": "The dynamical responses of XY ferromagnet driven by linearly polarised propagating and standing magnetic field wave have been studied by Monte Carlo simulation in three dimensions. In the case of propagating magnetic field wave (with specified amplitude, frequency and the wavelength), the low temper",
+    "url": "https://arxiv.org/pdf/1706.01619v6",
+    "categories": [
+      "cond-mat.stat-mech"
+    ]
+  },
+  {
+    "id": "2502.01654",
+    "title": "Predicting concentration levels of air pollutants by transfer learning and recurrent neural network",
+    "authors": [
+      "Iat Hang Fong",
+      "Tengyue Li",
+      "Simon Fong"
+    ],
+    "year": 2025,
+    "abstract": "Air pollution (AP) poses a great threat to human health, and people are paying more attention than ever to its prediction. Accurate prediction of AP helps people to plan for their outdoor activities and aids protecting human health. In this paper, long-short term memory (LSTM) recurrent neural netwo",
+    "url": "https://arxiv.org/pdf/2502.01654v1",
+    "categories": [
+      "cs.LG",
+      "cs.NE",
+      "physics.ao-ph"
+    ]
+  },
+  {
+    "id": "1803.02421",
+    "title": "Masked Conditional Neural Networks for Audio Classification",
+    "authors": [
+      "Fady Medhat",
+      "David Chesmore",
+      "John Robinson"
+    ],
+    "year": 2018,
+    "abstract": "We present the ConditionaL Neural Network (CLNN) and the Masked ConditionaL Neural Network (MCLNN) designed for temporal signal recognition. The CLNN takes into consideration the temporal nature of the sound signal and the MCLNN extends upon the CLNN through a binary mask to preserve the spatial loc",
+    "url": "https://arxiv.org/pdf/1803.02421v2",
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "cs.SD"
+    ]
+  },
+  {
+    "id": "2211.01485",
+    "title": "Information compression at the turbulent-phase transition in cold atom gases",
+    "authors": [
+      "R. Giampaoli",
+      "J. L. Figueiredo",
+      "J. D. Rodrigues"
+    ],
+    "year": 2022,
+    "abstract": "The statistical properties of physical systems in thermal equilibrium are blatantly different from their far-from-equilibrium counterparts. In the latter, fluctuations often dominate the dynamics and might cluster in ordered patterns in the form of dissipative coherent structures. Here, we study the",
+    "url": "https://arxiv.org/pdf/2211.01485v1",
+    "categories": [
+      "cond-mat.quant-gas",
+      "cond-mat.stat-mech",
+      "quant-ph"
+    ]
+  },
+  {
+    "id": "1301.1256",
+    "title": "Phase transitions in a complex network",
+    "authors": [
+      "Charles Radin",
+      "Lorenzo Sadun"
+    ],
+    "year": 2013,
+    "abstract": "We study a mean field model of a complex network, focusing on edge and triangle densities. Our first result is the derivation of a variational characterization of the entropy density, compatible with the infinite node limit. We then determine the optimizing graphs for small triangle density and a ra",
+    "url": "https://arxiv.org/pdf/1301.1256v4",
+    "categories": [
+      "math-ph",
+      "cond-mat.stat-mech",
+      "math.CO"
+    ]
+  },
+  {
+    "id": "2306.14753",
+    "title": "The Deep Arbitrary Polynomial Chaos Neural Network or how Deep Artificial Neural Networks could benefit from Data-Driven Homogeneous Chaos Theory",
+    "authors": [
+      "Sergey Oladyshkin",
+      "Timothy Praditia",
+      "Ilja Kr\u00f6ker"
+    ],
+    "year": 2023,
+    "abstract": "Artificial Intelligence and Machine learning have been widely used in various fields of mathematical computing, physical modeling, computational science, communication science, and stochastic analysis. Approaches based on Deep Artificial Neural Networks (DANN) are very popular in our days. Depending",
+    "url": "https://arxiv.org/pdf/2306.14753v1",
+    "categories": [
+      "cs.NE",
+      "stat.ML"
+    ]
+  },
+  {
+    "id": "1411.1792",
+    "title": "How transferable are features in deep neural networks?",
+    "authors": [
+      "Jason Yosinski",
+      "Jeff Clune",
+      "Yoshua Bengio"
+    ],
+    "year": 2014,
+    "abstract": "Many deep neural networks trained on natural images exhibit a curious phenomenon in common: on the first layer they learn features similar to Gabor filters and color blobs. Such first-layer features appear not to be specific to a particular dataset or task, but general in that they are applicable to",
+    "url": "https://arxiv.org/pdf/1411.1792v1",
+    "categories": [
+      "cs.LG",
+      "cs.NE"
+    ]
+  },
+  {
+    "id": "1807.02477",
+    "title": "Development of a sensory-neural network for medical diagnosing",
+    "authors": [
+      "Igor Grabec",
+      "Eva \u0160vegl",
+      "Mihael Sok"
+    ],
+    "year": 2018,
+    "abstract": "Performance of a sensory-neural network developed for diagnosing of diseases is described. Information about patient's condition is provided by answers to the questionnaire. Questions correspond to sensors generating signals when patients acknowledge symptoms. These signals excite neurons in which c",
+    "url": "https://arxiv.org/pdf/1807.02477v1",
+    "categories": [
+      "cs.NE"
+    ]
+  },
+  {
+    "id": "1606.00825",
+    "title": "Training a Hidden Markov Model with a Bayesian Spiking Neural Network",
+    "authors": [
+      "Amirhossein Tavanaei",
+      "Anthony S Maida"
+    ],
+    "year": 2016,
+    "abstract": "It is of some interest to understand how statistically based mechanisms for signal processing might be integrated with biologically motivated mechanisms such as neural networks. This paper explores a novel hybrid approach for classifying segments of sequential data, such as individual spoken works. ",
+    "url": "https://arxiv.org/pdf/1606.00825v2",
+    "categories": [
+      "cs.NE"
+    ]
+  },
+  {
+    "id": "9705121",
+    "title": "Unitary Matrix Models and Phase Transition",
+    "authors": [
+      "Masato Hisakado"
+    ],
+    "year": 1997,
+    "abstract": "We study the unitary matrix model with a topological term. We call the topological term the theta term. In the symmetric model there is the phase transition between the strong and weak coupling regime at $\u03bb_{c}=2$. If the Wilson term is bigger than the theta term, there is the strong-weak coupling p",
+    "url": "https://arxiv.org/pdf/hep-th/9705121v2",
+    "categories": [
+      "hep-th"
+    ]
+  },
+  {
+    "id": "1906.10015",
+    "title": "A Review on Neural Network Models of Schizophrenia and Autism Spectrum Disorder",
+    "authors": [
+      "Pablo Lanillos",
+      "Daniel Oliva",
+      "Anja Philippsen"
+    ],
+    "year": 2019,
+    "abstract": "This survey presents the most relevant neural network models of autism spectrum disorder and schizophrenia, from the first connectionist models to recent deep network architectures. We analyzed and compared the most representative symptoms with its neural model counterpart, detailing the alteration ",
+    "url": "https://arxiv.org/pdf/1906.10015v2",
+    "categories": [
+      "q-bio.NC",
+      "cs.AI",
+      "cs.NE"
+    ]
+  },
+  {
+    "id": "1711.09030",
+    "title": "Phase Transitions in Dense and Hot Matter",
+    "authors": [
+      "Veronica Dexheimer"
+    ],
+    "year": 2017,
+    "abstract": "In this conference proceeding, I discuss in detail the deconfinement to quark matter that takes place at large densities and/or temperatures. The first-order phase transition that is assumed to appear beyond a critical point gives rise to mixtures of phases when more than one globally conserved quan",
+    "url": "https://arxiv.org/pdf/1711.09030v1",
+    "categories": [
+      "nucl-th",
+      "astro-ph.HE"
+    ]
+  },
+  {
+    "id": "2208.10109",
+    "title": "Monte Carlo study of the phase transitions in the classical XY ferromagnets with random anisotropy",
+    "authors": [
+      "Olivia Mallick",
+      "Muktish Acharyya"
+    ],
+    "year": 2022,
+    "abstract": "The three-dimensional anisotropic classical XY ferromagnet has been investigated by extensive Monte Carlo simulation using the Metropolis single spin flip algorithm. The magnetization ($M$) and the susceptibility ($\u03c7$) are measured and studied as functions of the temperature of the system. For const",
+    "url": "https://arxiv.org/pdf/2208.10109v8",
+    "categories": [
+      "cond-mat.stat-mech"
+    ]
+  },
+  {
+    "id": "2603.01172",
+    "title": "Midterm Status Report of the ILC Technology Network Activities",
+    "authors": [
+      "ILC Technology Network"
+    ],
+    "year": 2026,
+    "abstract": "The ILC Technology Network (ITN) was established in 2022 by the ILC International Development Team, a subcommittee of the International Committee for Future Accelerators, to advance engineering studies toward the realisation of the International Linear Collider (ILC). While the ITN work packages foc",
+    "url": "https://arxiv.org/pdf/2603.01172v1",
+    "categories": [
+      "physics.acc-ph",
+      "hep-ex",
+      "hep-ph"
+    ]
+  },
+  {
+    "id": "2403.04957",
+    "title": "Automatic and Universal Prompt Injection Attacks against Large Language Models",
+    "authors": [
+      "Xiaogeng Liu",
+      "Zhiyuan Yu",
+      "Yizhe Zhang"
+    ],
+    "year": 2024,
+    "abstract": "Large Language Models (LLMs) excel in processing and generating human language, powered by their ability to interpret and follow instructions. However, their capabilities can be exploited through prompt injection attacks. These attacks manipulate LLM-integrated applications into producing responses ",
+    "url": "https://arxiv.org/pdf/2403.04957v1",
+    "categories": [
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2505.11717",
+    "title": "WebInject: Prompt Injection Attack to Web Agents",
+    "authors": [
+      "Xilong Wang",
+      "John Bloch",
+      "Zedian Shao"
+    ],
+    "year": 2025,
+    "abstract": "Multi-modal large language model (MLLM)-based web agents interact with webpage environments by generating actions based on screenshots of the webpages. In this work, we propose WebInject, a prompt injection attack that manipulates the webpage environment to induce a web agent to perform an attacker-",
+    "url": "https://arxiv.org/pdf/2505.11717v4",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2512.12583",
+    "title": "Detecting Prompt Injection Attacks Against Application Using Classifiers",
+    "authors": [
+      "Safwan Shaheer",
+      "G. M. Refatul Islam",
+      "Mohammad Rafid Hamid"
+    ],
+    "year": 2025,
+    "abstract": "Prompt injection attacks can compromise the security and stability of critical systems, from infrastructure to large web applications. This work curates and augments a prompt injection dataset based on the HackAPrompt Playground Submissions corpus and trains several classifiers, including LSTM, feed",
+    "url": "https://arxiv.org/pdf/2512.12583v1",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2510.03705",
+    "title": "Backdoor-Powered Prompt Injection Attacks Nullify Defense Methods",
+    "authors": [
+      "Yulin Chen",
+      "Haoran Li",
+      "Yuan Sui"
+    ],
+    "year": 2025,
+    "abstract": "With the development of technology, large language models (LLMs) have dominated the downstream natural language processing (NLP) tasks. However, because of the LLMs' instruction-following abilities and inability to distinguish the instructions in the data content, such as web pages from search engin",
+    "url": "https://arxiv.org/pdf/2510.03705v1",
+    "categories": [
+      "cs.CR"
+    ]
+  },
+  {
+    "id": "2402.06363",
+    "title": "StruQ: Defending Against Prompt Injection with Structured Queries",
+    "authors": [
+      "Sizhe Chen",
+      "Julien Piet",
+      "Chawin Sitawarin"
+    ],
+    "year": 2024,
+    "abstract": "Recent advances in Large Language Models (LLMs) enable exciting LLM-integrated applications, which perform text-based tasks by utilizing their advanced language understanding capabilities. However, as LLMs have improved, so have the attacks against them. Prompt injection attacks are an important thr",
+    "url": "https://arxiv.org/pdf/2402.06363v2",
+    "categories": [
+      "cs.CR"
+    ]
+  },
+  {
+    "id": "2411.00459",
+    "title": "Defense Against Prompt Injection Attack by Leveraging Attack Techniques",
+    "authors": [
+      "Yulin Chen",
+      "Haoran Li",
+      "Zihao Zheng"
+    ],
+    "year": 2024,
+    "abstract": "With the advancement of technology, large language models (LLMs) have achieved remarkable performance across various natural language processing (NLP) tasks, powering LLM-integrated applications like Microsoft Copilot. However, as LLMs continue to evolve, new vulnerabilities, especially prompt injec",
+    "url": "https://arxiv.org/pdf/2411.00459v6",
+    "categories": [
+      "cs.CR"
+    ]
+  },
+  {
+    "id": "2310.12815",
+    "title": "Formalizing and Benchmarking Prompt Injection Attacks and Defenses",
+    "authors": [
+      "Yupei Liu",
+      "Yuqi Jia",
+      "Runpeng Geng"
+    ],
+    "year": 2023,
+    "abstract": "A prompt injection attack aims to inject malicious instruction/data into the input of an LLM-Integrated Application such that it produces results as an attacker desires. Existing works are limited to case studies. As a result, the literature lacks a systematic understanding of prompt injection attac",
+    "url": "https://arxiv.org/pdf/2310.12815v5",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2504.07467",
+    "title": "Defense against Prompt Injection Attacks via Mixture of Encodings",
+    "authors": [
+      "Ruiyi Zhang",
+      "David Sullivan",
+      "Kyle Jackson"
+    ],
+    "year": 2025,
+    "abstract": "Large Language Models (LLMs) have emerged as a dominant approach for a wide range of NLP tasks, with their access to external information further enhancing their capabilities. However, this introduces new vulnerabilities, known as prompt injection attacks, where external content embeds malicious ins",
+    "url": "https://arxiv.org/pdf/2504.07467v1",
+    "categories": [
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2509.14285",
+    "title": "A Multi-Agent LLM Defense Pipeline Against Prompt Injection Attacks",
+    "authors": [
+      "S M Asif Hossain",
+      "Ruksat Khan Shayoni",
+      "Mohd Ruhul Ameen"
+    ],
+    "year": 2025,
+    "abstract": "Prompt injection attacks represent a major vulnerability in Large Language Model (LLM) deployments, where malicious instructions embedded in user inputs can override system prompts and induce unintended behaviors. This paper presents a novel multi-agent defense framework that employs specialized LLM",
+    "url": "https://arxiv.org/pdf/2509.14285v4",
+    "categories": [
+      "cs.CR",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "2505.15738",
+    "title": "Checkpoint-GCG: Auditing and Attacking Fine-Tuning-Based Prompt Injection Defenses",
+    "authors": [
+      "Xiaoxue Yang",
+      "Bozhidar Stevanoski",
+      "Matthieu Meeus"
+    ],
+    "year": 2025,
+    "abstract": "Large language models (LLMs) are increasingly deployed in real-world applications ranging from chatbots to agentic systems, where they are expected to process untrusted data and follow trusted instructions. Failure to distinguish between the two poses significant security risks, exploited by prompt ",
+    "url": "https://arxiv.org/pdf/2505.15738v2",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2505.18333",
+    "title": "A Critical Evaluation of Defenses against Prompt Injection Attacks",
+    "authors": [
+      "Yuqi Jia",
+      "Zedian Shao",
+      "Yupei Liu"
+    ],
+    "year": 2025,
+    "abstract": "Large Language Models (LLMs) are vulnerable to prompt injection attacks, and several defenses have recently been proposed, often claiming to mitigate these attacks successfully. However, we argue that existing studies lack a principled approach to evaluating these defenses. In this paper, we argue t",
+    "url": "https://arxiv.org/pdf/2505.18333v1",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2502.05174",
+    "title": "MELON: Provable Defense Against Indirect Prompt Injection Attacks in AI Agents",
+    "authors": [
+      "Kaijie Zhu",
+      "Xianjun Yang",
+      "Jindong Wang"
+    ],
+    "year": 2025,
+    "abstract": "Recent research has explored that LLM agents are vulnerable to indirect prompt injection (IPI) attacks, where malicious tasks embedded in tool-retrieved information can redirect the agent to take unauthorized actions. Existing defenses against IPI have significant limitations: either require essenti",
+    "url": "https://arxiv.org/pdf/2502.05174v4",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2512.16307",
+    "title": "Beyond the Benchmark: Innovative Defenses Against Prompt Injection Attacks",
+    "authors": [
+      "Safwan Shaheer",
+      "G. M. Refatul Islam",
+      "Mohammad Rafid Hamid"
+    ],
+    "year": 2025,
+    "abstract": "In this fast-evolving area of LLMs, our paper discusses the significant security risk presented by prompt injection attacks. It focuses on small open-sourced models, specifically the LLaMA family of models. We introduce novel defense mechanisms capable of generating automatic defenses and systematic",
+    "url": "https://arxiv.org/pdf/2512.16307v1",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2401.00290",
+    "title": "Red Teaming for Large Language Models At Scale: Tackling Hallucinations on Mathematics Tasks",
+    "authors": [
+      "Aleksander Buszydlik",
+      "Karol Dobiczek",
+      "Micha\u0142 Teodor Oko\u0144"
+    ],
+    "year": 2023,
+    "abstract": "We consider the problem of red teaming LLMs on elementary calculations and algebraic tasks to evaluate how various prompting techniques affect the quality of outputs. We present a framework to procedurally generate numerical questions and puzzles, and compare the results with and without the applica",
+    "url": "https://arxiv.org/pdf/2401.00290v1",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2310.09624",
+    "title": "ASSERT: Automated Safety Scenario Red Teaming for Evaluating the Robustness of Large Language Models",
+    "authors": [
+      "Alex Mei",
+      "Sharon Levy",
+      "William Yang Wang"
+    ],
+    "year": 2023,
+    "abstract": "As large language models are integrated into society, robustness toward a suite of prompts is increasingly important to maintain reliability in a high-variance environment.Robustness evaluations must comprehensively encapsulate the various settings in which a user may invoke an intelligent system. T",
+    "url": "https://arxiv.org/pdf/2310.09624v2",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "2509.17259",
+    "title": "Mind the Gap: Comparing Model- vs Agentic-Level Red Teaming with Action-Graph Observability on GPT-OSS-20B",
+    "authors": [
+      "Ilham Wicaksono",
+      "Zekun Wu",
+      "Rahul Patel"
+    ],
+    "year": 2025,
+    "abstract": "As the industry increasingly adopts agentic AI systems, understanding their unique vulnerabilities becomes critical. Prior research suggests that security flaws at the model level do not fully capture the risks present in agentic deployments, where models interact with tools and external environment",
+    "url": "https://arxiv.org/pdf/2509.17259v1",
+    "categories": [
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2501.05032",
+    "title": "Enhancing Human-Like Responses in Large Language Models",
+    "authors": [
+      "Ethem Ya\u011f\u0131z \u00c7al\u0131k",
+      "Talha R\u00fczgar Akku\u015f"
+    ],
+    "year": 2025,
+    "abstract": "This paper explores the advancements in making large language models (LLMs) more human-like. We focus on techniques that enhance natural language understanding, conversational coherence, and emotional intelligence in AI systems. The study evaluates various approaches, including fine-tuning with dive",
+    "url": "https://arxiv.org/pdf/2501.05032v2",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2402.14679",
+    "title": "Is Self-knowledge and Action Consistent or Not: Investigating Large Language Model's Personality",
+    "authors": [
+      "Yiming Ai",
+      "Zhiwei He",
+      "Ziyin Zhang"
+    ],
+    "year": 2024,
+    "abstract": "In this study, we delve into the validity of conventional personality questionnaires in capturing the human-like personality traits of Large Language Models (LLMs). Our objective is to assess the congruence between the personality traits LLMs claim to possess and their demonstrated tendencies in rea",
+    "url": "https://arxiv.org/pdf/2402.14679v2",
+    "categories": [
+      "cs.CL",
+      "cs.CY"
+    ]
+  },
+  {
+    "id": "2405.11357",
+    "title": "Large Language Models Lack Understanding of Character Composition of Words",
+    "authors": [
+      "Andrew Shin",
+      "Kunitake Kaneko"
+    ],
+    "year": 2024,
+    "abstract": "Large language models (LLMs) have demonstrated remarkable performances on a wide range of natural language tasks. Yet, LLMs' successes have been largely restricted to tasks concerning words, sentences, or documents, and it remains questionable how much they understand the minimal units of text, name",
+    "url": "https://arxiv.org/pdf/2405.11357v3",
+    "categories": [
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2403.09676",
+    "title": "Unmasking the Shadows of AI: Investigating Deceptive Capabilities in Large Language Models",
+    "authors": [
+      "Linge Guo"
+    ],
+    "year": 2024,
+    "abstract": "This research critically navigates the intricate landscape of AI deception, concentrating on deceptive behaviours of Large Language Models (LLMs). My objective is to elucidate this issue, examine the discourse surrounding it, and subsequently delve into its categorization and ramifications. The essa",
+    "url": "https://arxiv.org/pdf/2403.09676v1",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2402.19464",
+    "title": "Curiosity-driven Red-teaming for Large Language Models",
+    "authors": [
+      "Zhang-Wei Hong",
+      "Idan Shenfeld",
+      "Tsun-Hsuan Wang"
+    ],
+    "year": 2024,
+    "abstract": "Large language models (LLMs) hold great potential for many natural language applications but risk generating incorrect or toxic content. To probe when an LLM generates unwanted content, the current paradigm is to recruit a \\textit{red team} of human testers to design input prompts (i.e., test cases)",
+    "url": "https://arxiv.org/pdf/2402.19464v1",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "2601.03265",
+    "title": "Jailbreak-Zero: A Path to Pareto Optimal Red Teaming for Large Language Models",
+    "authors": [
+      "Kai Hu",
+      "Abhinav Aggarwal",
+      "Mehran Khodabandeh"
+    ],
+    "year": 2025,
+    "abstract": "This paper introduces Jailbreak-Zero, a novel red teaming methodology that shifts the paradigm of Large Language Model (LLM) safety evaluation from a constrained example-based approach to a more expansive and effective policy-based framework. By leveraging an attack LLM to generate a high volume of ",
+    "url": "https://arxiv.org/pdf/2601.03265v1",
+    "categories": [
+      "cs.CL",
+      "cs.CR",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "2401.12915",
+    "title": "Red Teaming Visual Language Models",
+    "authors": [
+      "Mukai Li",
+      "Lei Li",
+      "Yuwei Yin"
+    ],
+    "year": 2024,
+    "abstract": "VLMs (Vision-Language Models) extend the capabilities of LLMs (Large Language Models) to accept multimodal inputs. Since it has been verified that LLMs can be induced to generate harmful or inaccurate content through specific test cases (termed as Red Teaming), how VLMs perform in similar scenarios,",
+    "url": "https://arxiv.org/pdf/2401.12915v1",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "2505.00467",
+    "title": "Red Teaming Large Language Models for Healthcare",
+    "authors": [
+      "Vahid Balazadeh",
+      "Michael Cooper",
+      "David Pellow"
+    ],
+    "year": 2025,
+    "abstract": "We present the design process and findings of the pre-conference workshop at the Machine Learning for Healthcare Conference (2024) entitled Red Teaming Large Language Models for Healthcare, which took place on August 15, 2024. Conference participants, comprising a mix of computational and clinical e",
+    "url": "https://arxiv.org/pdf/2505.00467v2",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2512.06483",
+    "title": "Classifying German Language Proficiency Levels Using Large Language Models",
+    "authors": [
+      "Elias-Leander Ahlers",
+      "Witold Brunsmann",
+      "Malte Schilling"
+    ],
+    "year": 2025,
+    "abstract": "Assessing language proficiency is essential for education, as it enables instruction tailored to learners needs. This paper investigates the use of Large Language Models (LLMs) for automatically classifying German texts according to the Common European Framework of Reference for Languages (CEFR) int",
+    "url": "https://arxiv.org/pdf/2512.06483v1",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2407.01505",
+    "title": "Self-Cognition in Large Language Models: An Exploratory Study",
+    "authors": [
+      "Dongping Chen",
+      "Jiawen Shi",
+      "Yao Wan"
+    ],
+    "year": 2024,
+    "abstract": "While Large Language Models (LLMs) have achieved remarkable success across various applications, they also raise concerns regarding self-cognition. In this paper, we perform a pioneering study to explore self-cognition in LLMs. Specifically, we first construct a pool of self-cognition instruction pr",
+    "url": "https://arxiv.org/pdf/2407.01505v1",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "2309.02144",
+    "title": "Making Large Language Models Better Reasoners with Alignment",
+    "authors": [
+      "Peiyi Wang",
+      "Lei Li",
+      "Liang Chen"
+    ],
+    "year": 2023,
+    "abstract": "Reasoning is a cognitive process of using evidence to reach a sound conclusion. The reasoning capability is essential for large language models (LLMs) to serve as the brain of the artificial general intelligence agent. Recent studies reveal that fine-tuning LLMs on data with the chain of thought (CO",
+    "url": "https://arxiv.org/pdf/2309.02144v1",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "2403.17811",
+    "title": "Are Compressed Language Models Less Subgroup Robust?",
+    "authors": [
+      "Leonidas Gee",
+      "Andrea Zugarini",
+      "Novi Quadrianto"
+    ],
+    "year": 2024,
+    "abstract": "To reduce the inference cost of large language models, model compression is increasingly used to create smaller scalable models. However, little is known about their robustness to minority subgroups defined by the labels and attributes of a dataset. In this paper, we investigate the effects of 18 di",
+    "url": "https://arxiv.org/pdf/2403.17811v1",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ]
+  }
+]

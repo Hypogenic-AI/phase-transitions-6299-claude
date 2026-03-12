@@ -1,0 +1,13 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+We presented the first systematic study of adversarial prompt robustness through the lens of phase transitions.
+Using 1,652 API calls across two models and six instruction compliance tasks, we showed that phase transitions in adversarial robustness are real but strongly task-dependent.
+Safety-trained defenses exhibit no transition at any tested density (0--50\%), representing a qualitatively different robustness regime.
+Instruction compliance constraints, in contrast, can undergo sharp, first-order-like transitions at adversarial densities as low as $\rhoc \approx 0.01$, with sigmoid steepness $k \approx 500$ and $R^2 = 1.000$.
+
+The key takeaway is that instruction-based defenses are fundamentally more fragile than safety training---they can collapse with as little as 2\% adversarial content, and the collapse is nearly discontinuous, offering no early warning.
+This finding has direct implications for the design of guardrails in long-context applications, where even small amounts of adversarial content embedded in otherwise benign text could compromise instruction-level constraints.
+
+Future work should extend this analysis to open-source models where internal representations can be probed near the transition, test with gradient-optimized attacks (GCG), and perform fine-grained density sweeps in the critical region ($\rhoadv = 0.001$--$0.10$) with sufficient repeats to precisely characterize the transition shape and critical exponents.
+Mapping the full phase diagram across model families, constraint types, and attack methods would provide a comprehensive understanding of the boundaries of LLM robustness.

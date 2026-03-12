@@ -1,0 +1,26 @@
+\section{Related Work}
+\label{sec:related}
+
+\para{Adversarial attacks on LLMs.}
+\citet{zou2023universal} introduced GCG (Greedy Coordinate Gradient), a gradient-based method that optimizes discrete adversarial suffixes to bypass safety alignment.
+GCG demonstrated high attack success rates on Llama-2, Vicuna, and GPT-3.5/4, but used fixed suffix lengths (typically 20 tokens) without studying how the ratio of adversarial to total content affects success.
+Subsequent work has refined this approach: \citet{mu2025maskgcg} showed that approximately 83\% of suffix tokens are high-impact while 17\% are redundant, and \citet{eddoubi2026beyond} demonstrated that token position (prefix vs.\ suffix) significantly affects attack success.
+These findings suggest that adversarial effectiveness depends on structured properties of the adversarial content, not just its volume---but none characterize the density dependence as a phase transition.
+
+\para{Scaling laws in jailbreaking.}
+\citet{anil2024many} discovered that many-shot jailbreaking follows power-law scaling: the negative log-likelihood of harmful responses decreases as $C \cdot n^{-\alpha} + K$, where $n$ is the number of adversarial demonstrations.
+This is the most direct prior evidence for phase-transition-like behavior---attacks that fail at 5 shots succeed reliably at 256 shots, with the transition governed by a power law.
+\citet{fu2025short} complemented this with a theoretical analysis showing that robustness depends on $\Theta(\sqrt{M_\text{test}} / M_\text{train})$, where $M$ denotes adversarial suffix length, establishing a natural critical threshold where defense collapses.
+Our work unifies these observations by explicitly fitting phase transition models to the density-dependent attack success curve and characterizing the transition order and critical exponents.
+
+\para{Phase transitions in neural networks.}
+The concept of phase transitions has been productively applied to several neural network phenomena.
+\citet{levi2023grokking} characterized grokking---the delayed emergence of generalization---as a first-order phase transition, showing sharp, discontinuous jumps from memorization to generalization.
+\citet{varma2024grokking} provided an information-theoretic perspective on the same phenomenon.
+These works establish that neural network behavior can exhibit genuine phase transitions with well-defined critical points.
+We extend this framework to adversarial robustness, where we similarly observe sharp, discontinuous transitions for certain constraint types.
+
+\para{Jailbreak defenses and benchmarks.}
+The defense landscape includes adversarial training~\citep{fu2025short}, perplexity-based detection~\citep{hu2024gradient}, and safety-focused alignment.
+Standardized evaluation is provided by \textsc{JailbreakBench}~\citep{chao2024jailbreakbench} and \textsc{HarmBench}~\citep{mazeika2024harmbench}, while \citet{xu2024survey} offer a comprehensive taxonomy.
+Unlike these works, which evaluate defenses at fixed attack configurations, we study how defense effectiveness varies continuously with adversarial content density.

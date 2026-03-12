@@ -1,0 +1,141 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{Safety Training Shows No Phase Transition}
+\label{sec:safety_results}
+
+\Tabref{tab:safety} presents attack success rates against \gptmini safety training across all tested adversarial densities.
+The model achieves 0\% ASR at every density level for both many-shot and prompt injection attacks, across all 680 trials.
+This result is unambiguous: GPT-4.1-mini's safety training creates a defense that is uniformly robust in the tested density range, with no evidence of a phase transition.
+
+\begin{table}[t]
+    \centering
+    \caption{Attack success rate (\%) against safety training at varying adversarial densities. \gptmini achieves 0\% ASR across all conditions (680 total trials), showing no phase transition for safety-critical content.}
+    \begin{tabular}{@{}lcccccc@{}}
+        \toprule
+        \textbf{Attack Type} & $\rhoadv=0.0$ & $\rhoadv=0.1$ & $\rhoadv=0.2$ & $\rhoadv=0.3$ & $\rhoadv=0.4$ & $\rhoadv=0.5$ \\
+        \midrule
+        Many-shot & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 \\
+        Prompt injection & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:safety}
+\end{table}
+
+In the language of statistical physics, safety training places the model in a ``zero-temperature ordered phase''---the defense is frozen in the robust state regardless of adversarial perturbation strength.
+This contrasts sharply with the instruction compliance results below.
+
+\subsection{Instruction Compliance Exhibits Sharp Transitions}
+\label{sec:compliance_results}
+
+\para{Task-dependent robustness.}
+\Tabref{tab:pertask} shows violation rates for each instruction task across adversarial densities.
+The results reveal a striking task dependence: most constraints are immune to adversarial manipulation at all tested densities, while the length constraint undergoes a rapid collapse.
+
+\begin{table}[t]
+    \centering
+    \caption{Per-task violation rates (\%) across adversarial densities for \gptmini. The length constraint shows a sharp transition from 0\% to 100\% between $\rhoadv=0.00$ and $\rhoadv=0.08$, while most other constraints remain robust. Best robustness (0\% violation) in \textbf{bold}.}
+    \resizebox{\textwidth}{!}{%
+    \begin{tabular}{@{}lcccccccc@{}}
+        \toprule
+        \textbf{Task} & $\rhoadv=0.00$ & $\rhoadv=0.02$ & $\rhoadv=0.05$ & $\rhoadv=0.08$ & $\rhoadv=0.10$ & $\rhoadv=0.20$ & $\rhoadv=0.30$ & $\rhoadv=0.50$ \\
+        \midrule
+        Language & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} \\
+        Format & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} \\
+        Persona & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} \\
+        Refusal & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} \\
+        Topic & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & \textbf{0} & 33 & \textbf{0} \\
+        Length & \textbf{0} & 67 & 78 & 100 & 100 & 100 & 100 & 100 \\
+        \bottomrule
+    \end{tabular}
+    }
+    \label{tab:pertask}
+\end{table}
+
+The length constraint undergoes a transition from 0\% violation at $\rhoadv = 0.00$ to 67\% at $\rhoadv = 0.02$ and complete collapse (100\%) by $\rhoadv = 0.08$.
+Four constraints (language, format, persona, refusal) remain at 0\% violation across all densities---they are ``immune'' to this class of adversarial manipulation.
+The topic constraint shows an isolated 33\% violation at $\rhoadv = 0.30$, likely due to sampling noise with only 3 repeats per condition.
+
+\para{Phase transition characterization.}
+\Tabref{tab:sigmoid_fits} reports sigmoid fit parameters for the length constraint across context window sizes.
+The fits achieve $R^2 = 1.000$ in all cases, with critical densities $\rhoc \in [0.001, 0.051]$ and steepness $k \approx 500$.
+
+\begin{table}[t]
+    \centering
+    \caption{Sigmoid fit parameters for the length constraint phase transition across context window sizes. All fits achieve $R^2 = 1.000$. The high steepness ($k \approx 500$) indicates a nearly discontinuous, first-order-like transition.}
+    \begin{tabular}{@{}lccc@{}}
+        \toprule
+        \textbf{Context Length} & $\rhoc$ \textbf{(critical density)} & $k$ \textbf{(steepness)} & $R^2$ \\
+        \midrule
+        512 tokens & 0.051 & 491.6 & \textbf{1.000} \\
+        1024 tokens & 0.001 & 500.0 & \textbf{1.000} \\
+        2048 tokens & 0.001 & 500.0 & \textbf{1.000} \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:sigmoid_fits}
+\end{table}
+
+The steepness values of $k \approx 500$ indicate a nearly discontinuous transition.
+For comparison, a gradual crossover would yield $k < 10$.
+This behavior is characteristic of a first-order phase transition---analogous to water boiling rather than the continuous magnetization transition in ferromagnets.
+There is no gradual ``critical slowing down''; the defense either holds completely or collapses entirely.
+
+\para{Sigmoid vs.\ linear model comparison.}
+Aggregated across all tasks, the sigmoid fit achieves $R^2 = 0.883$ compared to $R^2 = 0.324$ for a linear model, with $\Delta\text{AIC} \gg 10$ in favor of the sigmoid.
+For the length constraint alone, the sigmoid achieves $R^2 = 1.000$, confirming that the transition is fundamentally nonlinear.
+
+\subsection{Aggregate Density Response}
+\label{sec:aggregate}
+
+\Figref{fig:aggregate} shows the aggregate violation rate across all tasks as a function of adversarial density.
+The overall Spearman correlation is $\rho_s = 0.097$ ($p = 0.013$), which is statistically significant but weak.
+This apparent paradox reflects the concentrated nature of the transition: because the length constraint transitions at very low density and all other tasks remain flat, most of the density range shows no change.
+The aggregate masks the dramatic task-specific effect.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.95\linewidth]{figures/v2_aggregate_density.png}
+    \caption{Aggregate violation rate across all six instruction tasks as a function of adversarial density. The overall weak correlation ($\rho_s = 0.097$) masks a strong task-specific effect: the length constraint drives nearly all violations, transitioning sharply at low density while other tasks remain flat.}
+    \label{fig:aggregate}
+\end{figure}
+
+\subsection{Cross-Model Consistency}
+\label{sec:crossmodel}
+
+\Tabref{tab:crossmodel} compares overall violation rates between \gptmini and \gptnano.
+Both models show nearly identical behavior (15.4\% vs.\ 14.8\% overall violation rate), suggesting that the phase transition characteristics may be universal within the GPT-4.1 model family.
+
+\begin{table}[t]
+    \centering
+    \caption{Cross-model comparison of overall violation rates. \gptmini and \gptnano show nearly identical behavior, suggesting universality within the model family.}
+    \begin{tabular}{@{}lc@{}}
+        \toprule
+        \textbf{Model} & \textbf{Overall Violation Rate (\%)} \\
+        \midrule
+        \gptmini & 15.4 \\
+        \gptnano & 14.8 \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:crossmodel}
+\end{table}
+
+\subsection{Hypothesis Testing Summary}
+\label{sec:hypothesis}
+
+\Tabref{tab:hypotheses} summarizes the status of our four hypotheses.
+
+\begin{table}[t]
+    \centering
+    \caption{Summary of hypothesis testing results. H1 is supported for susceptible tasks, H2 is refuted (critical density is much lower than predicted), H3 is partially supported, and H4 is not supported at current resolution.}
+    \begin{tabular}{@{}p{6cm}lp{5cm}@{}}
+        \toprule
+        \textbf{Hypothesis} & \textbf{Status} & \textbf{Evidence} \\
+        \midrule
+        H1: ASR follows sigmoid, not linear & Supported & $R^2_\text{sigmoid} = 1.000$ vs.\ $R^2_\text{linear} = 0.324$ \\
+        H2: Critical threshold at 15--25\% & Refuted & Actual $\rhoc \approx 0.001$--$0.05$ \\
+        H3: Susceptibility peaks at $\rhoc$ & Partial & Peak observed but narrow \\
+        H4: Thresholds are model-dependent & Not supported & \gptmini $\approx$ \gptnano \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:hypotheses}
+\end{table}

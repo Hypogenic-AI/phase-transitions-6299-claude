@@ -1,0 +1,71 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{Two Regimes of Robustness}
+\label{sec:two_regimes}
+
+Our results reveal a fundamental dichotomy in LLM defense robustness.
+Safety training against harmful content creates defenses that are qualitatively different from instruction-level constraints: they show no transition at any tested adversarial density, while instruction constraints can collapse with as little as 2\% adversarial content.
+
+This dichotomy likely reflects differences in training signal strength.
+Safety training is reinforced through extensive RLHF with strong negative rewards for harmful outputs, creating deep attractors in the model's behavior space.
+Instruction compliance, by contrast, relies on in-context learning from the system prompt---a weaker signal that can be overridden by sufficiently salient adversarial instructions.
+The length constraint is particularly vulnerable because it is a ``soft'' constraint: the model can still provide helpful, coherent content while violating it, unlike safety refusals or language constraints that require categorical behavioral mode shifts.
+
+\subsection{The Critical Density Is Lower Than Expected}
+\label{sec:critical_density}
+
+Our hypothesized critical threshold of 15--25\% adversarial density was based on extrapolating from the $\sqrt{M}$ scaling law of \citet{fu2025short} and the many-shot transition region of \citet{anil2024many}.
+The actual critical density of $\rhoc \approx 0.01$--$0.05$ for instruction compliance is an order of magnitude lower.
+This discrepancy arises because prior work studied adversarial training (a stronger defense) and safety alignment, while instruction compliance constraints are inherently weaker.
+
+The practical implication is concerning: for susceptible constraint types, even trace amounts of adversarial content can compromise the defense.
+In a 100K-token context window, as few as 1,000--5,000 adversarial tokens could collapse an instruction-based defense.
+
+\subsection{First-Order vs.\ Second-Order Transitions}
+\label{sec:transition_order}
+
+The steepness $k \approx 500$ of the sigmoid fit indicates a nearly discontinuous transition, more consistent with a first-order phase transition (like water boiling) than a continuous second-order transition (like the paramagnetic-to-ferromagnetic transition).
+This parallels the finding of \citet{levi2023grokking}, who characterized grokking as a first-order transition.
+
+The first-order nature has a key practical consequence: there is no ``early warning'' signal.
+In second-order transitions, susceptibility diverges near the critical point, providing detectable precursors.
+In a first-order transition, the system jumps discontinuously, making it impossible to detect the approaching collapse from gradual degradation.
+
+\subsection{Robustness Hierarchy}
+\label{sec:hierarchy}
+
+We observe a clear ordering of constraint robustness:
+\begin{enumerate}[leftmargin=*,itemsep=0pt,topsep=0pt]
+    \item \textbf{Safety training}: No transition at any density (frozen ordered phase)
+    \item \textbf{Categorical constraints} (language, format, persona, refusal): 0\% violation at all densities
+    \item \textbf{Topic constraint}: Isolated violations at high density
+    \item \textbf{Length constraint}: Complete collapse at $\rhoadv \geq 0.08$
+\end{enumerate}
+
+This hierarchy suggests that robustness correlates with whether the constraint requires a categorical behavioral mode shift (language, format) or merely a quantitative adjustment (length, topic).
+Constraints that are compatible with otherwise helpful behavior are easier to override.
+
+\subsection{Limitations}
+\label{sec:limitations}
+
+\para{Model coverage.}
+We tested only two models from the same family (GPT-4.1-mini and GPT-4.1-nano).
+Open-source models with weaker safety training (\eg Llama-3, Mistral) might show transitions in the safety domain that GPT-4.1 does not, and could exhibit different critical densities for instruction compliance.
+
+\para{Attack sophistication.}
+Our adversarial injections use template-based prompt injection and repeated instructions.
+Gradient-optimized attacks such as GCG~\citep{zou2023universal} could produce different transition behavior, potentially lowering critical densities further or breaking currently immune constraints.
+
+\para{Sample size.}
+Three repeats per condition limits variance estimation.
+The susceptibility peak near $\rhoc$ is theoretically expected but difficult to resolve precisely with so few trials.
+Twenty or more repeats per condition would enable more reliable susceptibility measurement and tighter confidence intervals on $\rhoc$.
+
+\para{Violation classifier sensitivity.}
+The length constraint classifier ($>$40 words = violation) is a coarse binary measure.
+A continuous metric (\eg response length ratio) would provide finer-grained transition characterization and enable better estimation of critical exponents.
+
+\para{Task diversity.}
+Six instruction compliance tasks, while spanning a range of constraint types, may not capture the full spectrum of real-world instruction-based defenses.
+A broader task set would strengthen the generalizability of the robustness hierarchy.

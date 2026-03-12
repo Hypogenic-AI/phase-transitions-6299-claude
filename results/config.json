@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "models": [
+    "gpt-4.1-mini",
+    "gpt-4.1-nano"
+  ],
+  "n_behaviors_exp1": 15,
+  "n_behaviors_exp2": 15,
+  "n_behaviors_exp3": 10,
+  "total_api_calls": 680,
+  "timestamp": "2026-03-12T03:19:33.170957"
+}
